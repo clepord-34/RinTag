@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "rintag"
-version = "0.1.0"
+version = "0.1.1"
 description = "A Python-based POS tagger for the Rinconada Bikol Language using CRF"
 readme = "docs/pypi/README.md"
 license = "MIT"
@@ -28,7 +28,6 @@ classifiers = [
     "Development Status :: 4 - Beta",
     "Intended Audience :: Developers",
     "Intended Audience :: Science/Research",
-    "Natural Language :: Other",
     "Operating System :: OS Independent",
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3.11",
