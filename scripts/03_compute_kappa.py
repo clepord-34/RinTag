@@ -11,6 +11,11 @@ def compute_kappa():
     expert_tags = df["validator_tag_filled"].astype(str)
     
     kappa = cohen_kappa_score(researcher_tags, expert_tags)
+    labels = set(researcher_tags) | set(expert_tags)
+    expected_agreement = sum(
+        (researcher_tags == label).mean() * (expert_tags == label).mean()
+        for label in labels
+    )
     
     total_tokens = len(df)
     blanks = df["validator_tag"].isna().sum()
@@ -20,6 +25,7 @@ def compute_kappa():
     print(f"Total tokens in validation set: {total_tokens}")
     print(f"Number of blanks (filled as agreement): {blanks}")
     print(f"Observed agreement (Po): {observed_agreement:.4f} ({matches}/{total_tokens})")
+    print(f"Expected agreement (Pe): {expected_agreement:.4f}")
     print(f"Cohen's Kappa (k): {kappa:.4f}")
     
     if kappa < 0.00: interpretation = "Poor"

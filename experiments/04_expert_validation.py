@@ -13,7 +13,14 @@ def expert_validation():
     
     total_tokens = len(df)
     matches = (researcher_tags == expert_tags).sum()
+    labels = set(researcher_tags) | set(expert_tags)
+    expected_agreement = sum(
+        (researcher_tags == label).mean() * (expert_tags == label).mean()
+        for label in labels
+    )
     
+    print(f"Observed agreement (Po): {matches / total_tokens:.4f}")
+    print(f"Expected agreement (Pe): {expected_agreement:.4f}")
     print(f"Cohen's Kappa (k): {kappa:.4f}")
     
     os.makedirs("results", exist_ok=True)

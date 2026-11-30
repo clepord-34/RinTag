@@ -193,6 +193,11 @@ def table8_expert_agreement() -> None:
     blanks = df["validator_tag"].isna().sum()
     matches = (researcher == expert).sum()
     po = matches / total
+    labels = set(researcher) | set(expert)
+    pe = sum(
+        (researcher == label).mean() * (expert == label).mean()
+        for label in labels
+    )
 
     rows = []
     for tag in sorted(researcher.unique()):
@@ -218,6 +223,7 @@ def table8_expert_agreement() -> None:
         f.write(f"Total tokens in validation set : {total:,}\n")
         f.write(f"Blank validator tags (=agree)  : {blanks:,}\n")
         f.write(f"Observed agreement (Po)        : {po:.4f}\n")
+        f.write(f"Expected agreement (Pe)        : {pe:.4f}\n")
         f.write(f"Cohen's Kappa (κ)              : {kappa:.4f}\n")
 
         if kappa < 0.00:   interp = "Poor"

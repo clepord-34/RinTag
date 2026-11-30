@@ -1,0 +1,30 @@
+{
+  "created_utc": "2026-11-30T09:27:26Z",
+  "versions": [
+    1,
+    2,
+    3
+  ],
+  "evalsets": {
+    "test": {
+      "id": "d32ba9917fe29462e66b302f8460668496366de103f21918d8a84eaa513a2fda",
+      "gold_source": "corpus_annotation",
+      "n_sentences": 200,
+      "n_tokens": 3183
+    },
+    "dev": {
+      "id": "4f2799c827ac68b307a6bd54f2e56ed2f3b31b65a85cc69b466f79ecb4f54bd6",
+      "gold_source": "corpus_annotation",
+      "n_sentences": 200,
+      "n_tokens": 2990
+    }
+  },
+  "bootstrap": {
+    "resamples": 1000,
+    "seed": 42
+  },
+  "leakage_audit_ok": {
+    "2": true,
+    "3": true
+  }
+}

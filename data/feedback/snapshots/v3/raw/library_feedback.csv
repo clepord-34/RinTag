@@ -1,0 +1,844 @@
+sentence_id,timestamp,full_sentence,token_index,token,model_tag,user-corrected_tag,confidence,is_oov,validator_tag
+1,2026-11-23T08:39:17+00:00,Sigurado mamumuya kita sadtu.,0,Sigurado,ADV,ADV,0.4149,FALSE,ADV
+1,2026-11-23T08:39:17+00:00,Sigurado mamumuya kita sadtu.,1,mamumuya,VERB,VERB,0.865,FALSE,VERB
+1,2026-11-23T08:39:17+00:00,Sigurado mamumuya kita sadtu.,2,kita,PRON,PRON,0.9987,FALSE,PRON
+1,2026-11-23T08:39:17+00:00,Sigurado mamumuya kita sadtu.,3,sadtu,ADV,ADV,0.4558,FALSE,ADV
+1,2026-11-23T08:39:17+00:00,Sigurado mamumuya kita sadtu.,4,.,PUNCT,PUNCT,0.999,FALSE,PUNCT
+2,2026-11-23T08:39:17+00:00,Siisay su naunang nagdadarang marigus,0,Siisay,PRON,PRON,0.9538,FALSE,PRON
+2,2026-11-23T08:39:17+00:00,Siisay su naunang nagdadarang marigus,1,su,DET,DET,0.9984,FALSE,DET
+2,2026-11-23T08:39:17+00:00,Siisay su naunang nagdadarang marigus,2,naunang,ADJ,VERB,0.7655,FALSE,VERB
+2,2026-11-23T08:39:17+00:00,Siisay su naunang nagdadarang marigus,3,nagdadarang,VERB,VERB,0.9899,TRUE,VERB
+2,2026-11-23T08:39:17+00:00,Siisay su naunang nagdadarang marigus,4,marigus,VERB,VERB,0.5434,FALSE,VERB
+3,2026-11-23T08:39:17+00:00,Alduw nagkaraanap sira.,0,Alduw,NOUN,NOUN,0.4597,FALSE,NOUN
+3,2026-11-23T08:39:17+00:00,Alduw nagkaraanap sira.,1,nagkaraanap,VERB,VERB,1,TRUE,VERB
+3,2026-11-23T08:39:17+00:00,Alduw nagkaraanap sira.,2,sira,PRON,PRON,0.9982,FALSE,PRON
+3,2026-11-23T08:39:17+00:00,Alduw nagkaraanap sira.,3,.,PUNCT,PUNCT,0.9999,FALSE,PUNCT
+4,2026-11-23T08:39:17+00:00,Kanako su papel na binakal ni Nanay,0,Kanako,PRON,PRON,0.998,FALSE,PRON
+4,2026-11-23T08:39:17+00:00,Kanako su papel na binakal ni Nanay,1,su,DET,DET,0.9966,FALSE,DET
+4,2026-11-23T08:39:17+00:00,Kanako su papel na binakal ni Nanay,2,papel,NOUN,NOUN,0.9452,FALSE,NOUN
+4,2026-11-23T08:39:17+00:00,Kanako su papel na binakal ni Nanay,3,na,PART,PART,0.9994,FALSE,PART
+4,2026-11-23T08:39:17+00:00,Kanako su papel na binakal ni Nanay,4,binakal,VERB,VERB,0.507,FALSE,VERB
+4,2026-11-23T08:39:17+00:00,Kanako su papel na binakal ni Nanay,5,ni,DET,ADP,0.6777,FALSE,ADP
+4,2026-11-23T08:39:17+00:00,Kanako su papel na binakal ni Nanay,6,Nanay,PROPN,NOUN,0.9574,FALSE,NOUN
+5,2026-11-23T08:39:17+00:00,Mayna ta magpuun na kita,0,Mayna,INTJ,INTJ,0.4465,FALSE,INTJ
+5,2026-11-23T08:39:17+00:00,Mayna ta magpuun na kita,1,ta,SCONJ,SCONJ,0.9448,FALSE,SCONJ
+5,2026-11-23T08:39:17+00:00,Mayna ta magpuun na kita,2,magpuun,VERB,VERB,0.9927,FALSE,VERB
+5,2026-11-23T08:39:17+00:00,Mayna ta magpuun na kita,3,na,ADV,ADV,0.9783,FALSE,ADV
+5,2026-11-23T08:39:17+00:00,Mayna ta magpuun na kita,4,kita,PRON,PRON,0.9984,FALSE,PRON
+6,2026-11-23T08:39:17+00:00,Importante na maturan adi ta,0,Importante,ADJ,ADJ,0.8117,FALSE,ADJ
+6,2026-11-23T08:39:17+00:00,Importante na maturan adi ta,1,na,PART,PART,0.9483,FALSE,PART
+6,2026-11-23T08:39:17+00:00,Importante na maturan adi ta,2,maturan,VERB,VERB,0.9744,FALSE,VERB
+6,2026-11-23T08:39:17+00:00,Importante na maturan adi ta,3,adi,PRON,PRON,0.9983,FALSE,PRON
+6,2026-11-23T08:39:17+00:00,Importante na maturan adi ta,4,ta,SCONJ,SCONJ,0.7569,FALSE,SCONJ
+7,2026-11-23T08:39:17+00:00,"puruton ngamin, agko kita piglilimanan",0,puruton,VERB,VERB,0.515,TRUE,VERB
+7,2026-11-23T08:39:17+00:00,"puruton ngamin, agko kita piglilimanan",1,ngamin,PRON,PRON,0.9804,FALSE,PRON
+7,2026-11-23T08:39:17+00:00,"puruton ngamin, agko kita piglilimanan",2,",",PUNCT,PUNCT,0.9999,FALSE,PUNCT
+7,2026-11-23T08:39:17+00:00,"puruton ngamin, agko kita piglilimanan",3,agko,VERB,VERB,0.9972,FALSE,VERB
+7,2026-11-23T08:39:17+00:00,"puruton ngamin, agko kita piglilimanan",4,kita,PRON,PRON,0.9978,FALSE,PRON
+7,2026-11-23T08:39:17+00:00,"puruton ngamin, agko kita piglilimanan",5,piglilimanan,VERB,VERB,0.994,TRUE,VERB
+8,2026-11-23T08:39:17+00:00,Siisay su pinakaimportante sa kanda ngamin .,0,Siisay,PRON,PRON,0.9037,FALSE,PRON
+8,2026-11-23T08:39:17+00:00,Siisay su pinakaimportante sa kanda ngamin .,1,su,DET,DET,0.9991,FALSE,DET
+8,2026-11-23T08:39:17+00:00,Siisay su pinakaimportante sa kanda ngamin .,2,pinakaimportante,VERB,ADJ,0.5924,TRUE,ADJ
+8,2026-11-23T08:39:17+00:00,Siisay su pinakaimportante sa kanda ngamin .,3,sa,ADP,ADP,0.9994,FALSE,ADP
+8,2026-11-23T08:39:17+00:00,Siisay su pinakaimportante sa kanda ngamin .,4,kanda,PRON,PRON,0.9424,FALSE,PRON
+8,2026-11-23T08:39:17+00:00,Siisay su pinakaimportante sa kanda ngamin .,5,ngamin,PRON,PRON,0.9636,FALSE,PRON
+8,2026-11-23T08:39:17+00:00,Siisay su pinakaimportante sa kanda ngamin .,6,.,PUNCT,PUNCT,1,FALSE,PUNCT
+9,2026-11-23T08:39:17+00:00,Diyos maray na alduw,0,Diyos,PROPN,NOUN,0.6758,FALSE,NOUN
+9,2026-11-23T08:39:17+00:00,Diyos maray na alduw,1,maray,ADJ,ADJ,0.9946,FALSE,ADJ
+9,2026-11-23T08:39:17+00:00,Diyos maray na alduw,2,na,PART,PART,0.9915,FALSE,PART
+9,2026-11-23T08:39:17+00:00,Diyos maray na alduw,3,alduw,NOUN,NOUN,0.9957,FALSE,NOUN
+10,2026-11-23T08:39:17+00:00,Nagpanik su igin sadtu alangkaw na kawuy.,0,Nagpanik,VERB,VERB,0.9999,FALSE,VERB
+10,2026-11-23T08:39:17+00:00,Nagpanik su igin sadtu alangkaw na kawuy.,1,su,DET,DET,0.9086,FALSE,DET
+10,2026-11-23T08:39:17+00:00,Nagpanik su igin sadtu alangkaw na kawuy.,2,igin,NOUN,NOUN,0.9995,FALSE,NOUN
+10,2026-11-23T08:39:17+00:00,Nagpanik su igin sadtu alangkaw na kawuy.,3,sadtu,ADP,ADP,0.9657,FALSE,ADP
+10,2026-11-23T08:39:17+00:00,Nagpanik su igin sadtu alangkaw na kawuy.,4,alangkaw,ADJ,ADJ,0.5359,FALSE,ADJ
+10,2026-11-23T08:39:17+00:00,Nagpanik su igin sadtu alangkaw na kawuy.,5,na,PART,PART,0.9888,FALSE,PART
+10,2026-11-23T08:39:17+00:00,Nagpanik su igin sadtu alangkaw na kawuy.,6,kawuy,NOUN,NOUN,0.997,FALSE,NOUN
+10,2026-11-23T08:39:17+00:00,Nagpanik su igin sadtu alangkaw na kawuy.,7,.,PUNCT,PUNCT,1,FALSE,PUNCT
+11,2026-11-23T08:39:17+00:00,migbayadan kita utro ngani,0,migbayadan,VERB,VERB,0.9998,TRUE,VERB
+11,2026-11-23T08:39:17+00:00,migbayadan kita utro ngani,1,kita,PRON,PRON,0.9963,FALSE,PRON
+11,2026-11-23T08:39:17+00:00,migbayadan kita utro ngani,2,utro,ADV,ADV,0.9557,FALSE,ADV
+11,2026-11-23T08:39:17+00:00,migbayadan kita utro ngani,3,ngani,PART,PART,0.7662,FALSE,PART
+12,2026-11-23T08:39:17+00:00,Maati su ayam nira,0,Maati,ADJ,ADJ,0.7343,FALSE,ADJ
+12,2026-11-23T08:39:17+00:00,Maati su ayam nira,1,su,DET,DET,0.9988,FALSE,DET
+12,2026-11-23T08:39:17+00:00,Maati su ayam nira,2,ayam,NOUN,NOUN,0.9974,FALSE,NOUN
+12,2026-11-23T08:39:17+00:00,Maati su ayam nira,3,nira,PRON,PRON,0.9971,FALSE,PRON
+13,2026-11-23T08:39:17+00:00,Igrupo adi sa tawu  bagay  ayup o lugar,0,Igrupo,VERB,VERB,0.7729,TRUE,VERB
+13,2026-11-23T08:39:17+00:00,Igrupo adi sa tawu  bagay  ayup o lugar,1,adi,PRON,PRON,0.9996,FALSE,PRON
+13,2026-11-23T08:39:17+00:00,Igrupo adi sa tawu  bagay  ayup o lugar,2,sa,ADP,ADP,0.9999,FALSE,ADP
+13,2026-11-23T08:39:17+00:00,Igrupo adi sa tawu  bagay  ayup o lugar,3,tawu,NOUN,NOUN,0.9911,FALSE,NOUN
+13,2026-11-23T08:39:17+00:00,Igrupo adi sa tawu  bagay  ayup o lugar,4,bagay,NOUN,NOUN,0.7817,FALSE,NOUN
+13,2026-11-23T08:39:17+00:00,Igrupo adi sa tawu  bagay  ayup o lugar,5,ayup,NOUN,NOUN,0.9915,FALSE,NOUN
+13,2026-11-23T08:39:17+00:00,Igrupo adi sa tawu  bagay  ayup o lugar,6,o,CCONJ,CCONJ,0.9976,FALSE,CCONJ
+13,2026-11-23T08:39:17+00:00,Igrupo adi sa tawu  bagay  ayup o lugar,7,lugar,NOUN,NOUN,0.9992,FALSE,NOUN
+14,2026-11-23T08:39:17+00:00,"Alduw na Sabado, nagiyan iya sadtu salug.",0,Alduw,NOUN,NOUN,0.6658,FALSE,NOUN
+14,2026-11-23T08:39:17+00:00,"Alduw na Sabado, nagiyan iya sadtu salug.",1,na,PART,PART,0.9927,FALSE,PART
+14,2026-11-23T08:39:17+00:00,"Alduw na Sabado, nagiyan iya sadtu salug.",2,Sabado,PROPN,PROPN,0.8321,FALSE,PROPN
+14,2026-11-23T08:39:17+00:00,"Alduw na Sabado, nagiyan iya sadtu salug.",3,",",PUNCT,PUNCT,0.9999,FALSE,PUNCT
+14,2026-11-23T08:39:17+00:00,"Alduw na Sabado, nagiyan iya sadtu salug.",4,nagiyan,VERB,VERB,0.9999,FALSE,VERB
+14,2026-11-23T08:39:17+00:00,"Alduw na Sabado, nagiyan iya sadtu salug.",5,iya,PRON,PRON,0.9996,FALSE,PRON
+14,2026-11-23T08:39:17+00:00,"Alduw na Sabado, nagiyan iya sadtu salug.",6,sadtu,ADP,ADP,0.9975,FALSE,ADP
+14,2026-11-23T08:39:17+00:00,"Alduw na Sabado, nagiyan iya sadtu salug.",7,salug,NOUN,NOUN,0.9965,FALSE,NOUN
+14,2026-11-23T08:39:17+00:00,"Alduw na Sabado, nagiyan iya sadtu salug.",8,.,PUNCT,PUNCT,0.9999,FALSE,PUNCT
+15,2026-11-23T08:39:17+00:00,Paggalin  ni Nanay Sisa  nagiyan tulus iya sadtu sapa,0,Paggalin,NOUN,NOUN,0.9789,FALSE,NOUN
+15,2026-11-23T08:39:17+00:00,Paggalin  ni Nanay Sisa  nagiyan tulus iya sadtu sapa,1,ni,DET,ADP,0.9638,FALSE,ADP
+15,2026-11-23T08:39:17+00:00,Paggalin  ni Nanay Sisa  nagiyan tulus iya sadtu sapa,2,Nanay,NOUN,NOUN,0.6941,FALSE,NOUN
+15,2026-11-23T08:39:17+00:00,Paggalin  ni Nanay Sisa  nagiyan tulus iya sadtu sapa,3,Sisa,PROPN,PROPN,0.9934,FALSE,PROPN
+15,2026-11-23T08:39:17+00:00,Paggalin  ni Nanay Sisa  nagiyan tulus iya sadtu sapa,4,nagiyan,VERB,VERB,0.9989,FALSE,VERB
+15,2026-11-23T08:39:17+00:00,Paggalin  ni Nanay Sisa  nagiyan tulus iya sadtu sapa,5,tulus,ADV,ADV,0.8664,FALSE,ADV
+15,2026-11-23T08:39:17+00:00,Paggalin  ni Nanay Sisa  nagiyan tulus iya sadtu sapa,6,iya,PRON,PRON,0.9984,FALSE,PRON
+15,2026-11-23T08:39:17+00:00,Paggalin  ni Nanay Sisa  nagiyan tulus iya sadtu sapa,7,sadtu,ADP,ADP,0.9996,FALSE,ADP
+15,2026-11-23T08:39:17+00:00,Paggalin  ni Nanay Sisa  nagiyan tulus iya sadtu sapa,8,sapa,NOUN,NOUN,0.9957,FALSE,NOUN
+16,2026-11-23T08:39:17+00:00,Maray adi sa kulug sa burus,0,Maray,ADJ,ADJ,0.6784,FALSE,ADJ
+16,2026-11-23T08:39:17+00:00,Maray adi sa kulug sa burus,1,adi,PRON,PRON,0.9965,FALSE,PRON
+16,2026-11-23T08:39:17+00:00,Maray adi sa kulug sa burus,2,sa,ADP,ADP,0.9996,FALSE,ADP
+16,2026-11-23T08:39:17+00:00,Maray adi sa kulug sa burus,3,kulug,NOUN,NOUN,0.9953,FALSE,NOUN
+16,2026-11-23T08:39:17+00:00,Maray adi sa kulug sa burus,4,sa,ADP,ADP,1,FALSE,ADP
+16,2026-11-23T08:39:17+00:00,Maray adi sa kulug sa burus,5,burus,NOUN,NOUN,0.9995,TRUE,NOUN
+17,2026-11-23T08:39:17+00:00,su upus sadtu itaas ku kawuy.,0,su,DET,DET,0.9939,FALSE,DET
+17,2026-11-23T08:39:17+00:00,su upus sadtu itaas ku kawuy.,1,upus,NOUN,NOUN,0.996,FALSE,NOUN
+17,2026-11-23T08:39:17+00:00,su upus sadtu itaas ku kawuy.,2,sadtu,ADP,ADP,0.9984,FALSE,ADP
+17,2026-11-23T08:39:17+00:00,su upus sadtu itaas ku kawuy.,3,itaas,NOUN,NOUN,0.9988,FALSE,NOUN
+17,2026-11-23T08:39:17+00:00,su upus sadtu itaas ku kawuy.,4,ku,DET,ADP,0.6407,FALSE,ADP
+17,2026-11-23T08:39:17+00:00,su upus sadtu itaas ku kawuy.,5,kawuy,NOUN,NOUN,0.9997,FALSE,NOUN
+17,2026-11-23T08:39:17+00:00,su upus sadtu itaas ku kawuy.,6,.,PUNCT,PUNCT,0.9999,FALSE,PUNCT
+18,2026-11-23T08:39:17+00:00,maggibu sa maray Tumabang sa kapwa tawu .,0,maggibu,VERB,VERB,0.9968,TRUE,VERB
+18,2026-11-23T08:39:17+00:00,maggibu sa maray Tumabang sa kapwa tawu .,1,sa,ADP,ADP,0.9997,FALSE,ADP
+18,2026-11-23T08:39:17+00:00,maggibu sa maray Tumabang sa kapwa tawu .,2,maray,ADJ,ADJ,0.9776,FALSE,ADJ
+18,2026-11-23T08:39:17+00:00,maggibu sa maray Tumabang sa kapwa tawu .,3,Tumabang,VERB,VERB,0.6431,FALSE,VERB
+18,2026-11-23T08:39:17+00:00,maggibu sa maray Tumabang sa kapwa tawu .,4,sa,ADP,ADP,0.9995,FALSE,ADP
+18,2026-11-23T08:39:17+00:00,maggibu sa maray Tumabang sa kapwa tawu .,5,kapwa,NOUN,NOUN,0.9931,FALSE,NOUN
+18,2026-11-23T08:39:17+00:00,maggibu sa maray Tumabang sa kapwa tawu .,6,tawu,NOUN,NOUN,0.967,FALSE,NOUN
+18,2026-11-23T08:39:17+00:00,maggibu sa maray Tumabang sa kapwa tawu .,7,.,PUNCT,PUNCT,1,FALSE,PUNCT
+19,2026-11-23T08:39:17+00:00,Diri sira naapunan  nakatapos tulus ta naamay sirang nagpila,0,Diri,PART,PART,0.9048,FALSE,PART
+19,2026-11-23T08:39:17+00:00,Diri sira naapunan  nakatapos tulus ta naamay sirang nagpila,1,sira,PRON,PRON,0.9915,FALSE,PRON
+19,2026-11-23T08:39:17+00:00,Diri sira naapunan  nakatapos tulus ta naamay sirang nagpila,2,naapunan,VERB,VERB,0.9999,TRUE,VERB
+19,2026-11-23T08:39:17+00:00,Diri sira naapunan  nakatapos tulus ta naamay sirang nagpila,3,nakatapos,VERB,VERB,0.8409,FALSE,VERB
+19,2026-11-23T08:39:17+00:00,Diri sira naapunan  nakatapos tulus ta naamay sirang nagpila,4,tulus,ADV,ADV,0.9287,FALSE,ADV
+19,2026-11-23T08:39:17+00:00,Diri sira naapunan  nakatapos tulus ta naamay sirang nagpila,5,ta,SCONJ,SCONJ,0.9906,FALSE,SCONJ
+19,2026-11-23T08:39:17+00:00,Diri sira naapunan  nakatapos tulus ta naamay sirang nagpila,6,naamay,VERB,ADV,0.8936,TRUE,ADV
+19,2026-11-23T08:39:17+00:00,Diri sira naapunan  nakatapos tulus ta naamay sirang nagpila,7,sirang,PRON,PRON,0.9787,FALSE,PRON
+19,2026-11-23T08:39:17+00:00,Diri sira naapunan  nakatapos tulus ta naamay sirang nagpila,8,nagpila,VERB,VERB,0.999,FALSE,VERB
+20,2026-11-23T08:39:17+00:00,Nagibu ngamin diri nagibu diri nagibu pataas diri nagibo Magsurat sa limang pangungusap.,0,Nagibu,VERB,VERB,0.9998,FALSE,VERB
+20,2026-11-23T08:39:17+00:00,Nagibu ngamin diri nagibu diri nagibu pataas diri nagibo Magsurat sa limang pangungusap.,1,ngamin,PRON,PRON,0.9692,FALSE,PRON
+20,2026-11-23T08:39:17+00:00,Nagibu ngamin diri nagibu diri nagibu pataas diri nagibo Magsurat sa limang pangungusap.,2,diri,PART,PART,0.9947,FALSE,PART
+20,2026-11-23T08:39:17+00:00,Nagibu ngamin diri nagibu diri nagibu pataas diri nagibo Magsurat sa limang pangungusap.,3,nagibu,VERB,VERB,0.9975,FALSE,VERB
+20,2026-11-23T08:39:17+00:00,Nagibu ngamin diri nagibu diri nagibu pataas diri nagibo Magsurat sa limang pangungusap.,4,diri,PART,PART,0.9975,FALSE,PART
+20,2026-11-23T08:39:17+00:00,Nagibu ngamin diri nagibu diri nagibu pataas diri nagibo Magsurat sa limang pangungusap.,5,nagibu,VERB,VERB,0.9999,FALSE,VERB
+20,2026-11-23T08:39:17+00:00,Nagibu ngamin diri nagibu diri nagibu pataas diri nagibo Magsurat sa limang pangungusap.,6,pataas,ADV,ADV,0.8414,FALSE,ADV
+20,2026-11-23T08:39:17+00:00,Nagibu ngamin diri nagibu diri nagibu pataas diri nagibo Magsurat sa limang pangungusap.,7,diri,PART,PART,0.9986,FALSE,PART
+20,2026-11-23T08:39:17+00:00,Nagibu ngamin diri nagibu diri nagibu pataas diri nagibo Magsurat sa limang pangungusap.,8,nagibo,VERB,VERB,0.9987,FALSE,VERB
+20,2026-11-23T08:39:17+00:00,Nagibu ngamin diri nagibu diri nagibu pataas diri nagibo Magsurat sa limang pangungusap.,9,Magsurat,VERB,VERB,1,FALSE,VERB
+20,2026-11-23T08:39:17+00:00,Nagibu ngamin diri nagibu diri nagibu pataas diri nagibo Magsurat sa limang pangungusap.,10,sa,ADP,ADP,1,FALSE,ADP
+20,2026-11-23T08:39:17+00:00,Nagibu ngamin diri nagibu diri nagibu pataas diri nagibo Magsurat sa limang pangungusap.,11,limang,ADJ,NUM,0.4722,FALSE,NUM
+20,2026-11-23T08:39:17+00:00,Nagibu ngamin diri nagibu diri nagibu pataas diri nagibo Magsurat sa limang pangungusap.,12,pangungusap,NOUN,NOUN,0.9998,FALSE,NOUN
+20,2026-11-23T08:39:17+00:00,Nagibu ngamin diri nagibu diri nagibu pataas diri nagibo Magsurat sa limang pangungusap.,13,.,PUNCT,PUNCT,1,FALSE,PUNCT
+21,2026-11-23T08:36:23.800391+00:00,syudad kan iriga,0,syudad,NOUN,NOUN,0.865986203,FALSE,NOUN
+21,2026-11-23T08:36:23.800391+00:00,syudad kan iriga,1,kan,ADP,ADP,0.948968976,FALSE,ADP
+21,2026-11-23T08:36:23.800391+00:00,syudad kan iriga,2,iriga,NOUN,PROPN,0.928007961,FALSE,PROPN
+22,2026-11-23T08:40:18.674366+00:00,Batit paturog na,0,Batit,NOUN,NOUN,0.622964772,TRUE,NOUN
+22,2026-11-23T08:40:18.674366+00:00,Batit paturog na,1,paturog,VERB,VERB,0.377557208,TRUE,VERB
+22,2026-11-23T08:40:18.674366+00:00,Batit paturog na,2,na,ADV,ADV,0.876692531,FALSE,ADV
+23,2026-11-23T08:49:18.889841+00:00,Aroroy baga kuno adi,0,Aroroy,PROPN,PROPN,0.644981973,TRUE,PROPN
+23,2026-11-23T08:49:18.889841+00:00,Aroroy baga kuno adi,1,baga,ADV,PART,0.685531305,FALSE,PART
+23,2026-11-23T08:49:18.889841+00:00,Aroroy baga kuno adi,2,kuno,PART,PART,0.759361471,FALSE,PART
+23,2026-11-23T08:49:18.889841+00:00,Aroroy baga kuno adi,3,adi,PRON,PRON,0.999963087,FALSE,PRON
+24,2026-11-23T08:50:18.219547+00:00,Dawa ngani maali Kakaunun sigi sigi.,0,Dawa,SCONJ,SCONJ,0.999894944,FALSE,SCONJ
+24,2026-11-23T08:50:18.219547+00:00,Dawa ngani maali Kakaunun sigi sigi.,1,ngani,PART,PART,0.999944661,FALSE,PART
+24,2026-11-23T08:50:18.219547+00:00,Dawa ngani maali Kakaunun sigi sigi.,2,maali,ADJ,ADJ,0.63554738,TRUE,ADJ
+24,2026-11-23T08:50:18.219547+00:00,Dawa ngani maali Kakaunun sigi sigi.,3,Kakaunun,ADJ,VERB,0.6042113,TRUE,VERB
+24,2026-11-23T08:50:18.219547+00:00,Dawa ngani maali Kakaunun sigi sigi.,4,sigi,ADJ,ADV,0.383530463,FALSE,ADV
+24,2026-11-23T08:50:18.219547+00:00,Dawa ngani maali Kakaunun sigi sigi.,5,sigi,NOUN,ADV,0.407003286,FALSE,ADV
+24,2026-11-23T08:50:18.219547+00:00,Dawa ngani maali Kakaunun sigi sigi.,6,.,PUNCT,PUNCT,0.999991385,FALSE,PUNCT
+25,2026-11-23T09:01:46.888996+00:00,sari paiyan ading baga na uda,0,sari,ADV,ADV,0.585617931,FALSE,ADV
+25,2026-11-23T09:01:46.888996+00:00,sari paiyan ading baga na uda,1,paiyan,ADV,VERB,0.83868062,FALSE,VERB
+25,2026-11-23T09:01:46.888996+00:00,sari paiyan ading baga na uda,2,ading,PRON,PRON,0.997090405,FALSE,PRON
+25,2026-11-23T09:01:46.888996+00:00,sari paiyan ading baga na uda,3,baga,PART,ADV,0.744306892,FALSE,ADV
+25,2026-11-23T09:01:46.888996+00:00,sari paiyan ading baga na uda,4,na,ADV,PART,0.884214314,FALSE,PART
+25,2026-11-23T09:01:46.888996+00:00,sari paiyan ading baga na uda,5,uda,VERB,VERB,0.944901381,FALSE,VERB
+26,2026-11-23T09:04:35.542907+00:00,"Mayna, usaya na ding lamisa ta magkaun na kita",0,Mayna,INTJ,INTJ,0.419006245,FALSE,INTJ
+26,2026-11-23T09:04:35.542907+00:00,"Mayna, usaya na ding lamisa ta magkaun na kita",1,",",PUNCT,PUNCT,0.999996563,FALSE,PUNCT
+26,2026-11-23T09:04:35.542907+00:00,"Mayna, usaya na ding lamisa ta magkaun na kita",2,usaya,VERB,VERB,0.816341203,TRUE,VERB
+26,2026-11-23T09:04:35.542907+00:00,"Mayna, usaya na ding lamisa ta magkaun na kita",3,na,ADV,ADV,0.82592869,FALSE,ADV
+26,2026-11-23T09:04:35.542907+00:00,"Mayna, usaya na ding lamisa ta magkaun na kita",4,ding,ADP,DET,0.298095291,FALSE,DET
+26,2026-11-23T09:04:35.542907+00:00,"Mayna, usaya na ding lamisa ta magkaun na kita",5,lamisa,NOUN,NOUN,0.749286014,TRUE,NOUN
+26,2026-11-23T09:04:35.542907+00:00,"Mayna, usaya na ding lamisa ta magkaun na kita",6,ta,SCONJ,SCONJ,0.983313237,FALSE,SCONJ
+26,2026-11-23T09:04:35.542907+00:00,"Mayna, usaya na ding lamisa ta magkaun na kita",7,magkaun,VERB,VERB,0.91776981,FALSE,VERB
+26,2026-11-23T09:04:35.542907+00:00,"Mayna, usaya na ding lamisa ta magkaun na kita",8,na,ADV,ADV,0.997283634,FALSE,ADV
+26,2026-11-23T09:04:35.542907+00:00,"Mayna, usaya na ding lamisa ta magkaun na kita",9,kita,PRON,PRON,0.999818631,FALSE,PRON
+27,2026-11-23T09:07:13.212925+00:00,sa arog ngane kading paagi nagibo su unang bubon.,0,sa,ADP,ADP,0.999936525,FALSE,ADP
+27,2026-11-23T09:07:13.212925+00:00,sa arog ngane kading paagi nagibo su unang bubon.,1,arog,ADP,ADP,0.828629209,FALSE,ADP
+27,2026-11-23T09:07:13.212925+00:00,sa arog ngane kading paagi nagibo su unang bubon.,2,ngane,NOUN,PART,0.329845228,FALSE,PART
+27,2026-11-23T09:07:13.212925+00:00,sa arog ngane kading paagi nagibo su unang bubon.,3,kading,PRON,DET,0.747981105,FALSE,DET
+27,2026-11-23T09:07:13.212925+00:00,sa arog ngane kading paagi nagibo su unang bubon.,4,paagi,NOUN,NOUN,0.691190134,FALSE,NOUN
+27,2026-11-23T09:07:13.212925+00:00,sa arog ngane kading paagi nagibo su unang bubon.,5,nagibo,VERB,VERB,0.999970034,FALSE,VERB
+27,2026-11-23T09:07:13.212925+00:00,sa arog ngane kading paagi nagibo su unang bubon.,6,su,DET,DET,0.999091573,FALSE,DET
+27,2026-11-23T09:07:13.212925+00:00,sa arog ngane kading paagi nagibo su unang bubon.,7,unang,ADJ,ADJ,0.99544834,FALSE,ADJ
+27,2026-11-23T09:07:13.212925+00:00,sa arog ngane kading paagi nagibo su unang bubon.,8,bubon,NOUN,NOUN,0.998677732,FALSE,NOUN
+27,2026-11-23T09:07:13.212925+00:00,sa arog ngane kading paagi nagibo su unang bubon.,9,.,PUNCT,PUNCT,0.999994331,FALSE,PUNCT
+28,2026-11-23T09:09:47.398479+00:00,Mudtu na ku inabut sira sadtu iiyanan.,0,Mudtu,VERB,NOUN,0.603930642,TRUE,NOUN
+28,2026-11-23T09:09:47.398479+00:00,Mudtu na ku inabut sira sadtu iiyanan.,1,na,ADV,ADV,0.893560206,FALSE,ADV
+28,2026-11-23T09:09:47.398479+00:00,Mudtu na ku inabut sira sadtu iiyanan.,2,ku,DET,SCONJ,0.715417567,FALSE,SCONJ
+28,2026-11-23T09:09:47.398479+00:00,Mudtu na ku inabut sira sadtu iiyanan.,3,inabut,VERB,VERB,0.705461126,FALSE,VERB
+28,2026-11-23T09:09:47.398479+00:00,Mudtu na ku inabut sira sadtu iiyanan.,4,sira,PRON,PRON,0.999638355,FALSE,PRON
+28,2026-11-23T09:09:47.398479+00:00,Mudtu na ku inabut sira sadtu iiyanan.,5,sadtu,ADP,ADP,0.994825172,FALSE,ADP
+28,2026-11-23T09:09:47.398479+00:00,Mudtu na ku inabut sira sadtu iiyanan.,6,iiyanan,NOUN,NOUN,0.955603205,TRUE,NOUN
+28,2026-11-23T09:09:47.398479+00:00,Mudtu na ku inabut sira sadtu iiyanan.,7,.,PUNCT,PUNCT,0.999992974,FALSE,PUNCT
+29,2026-11-23T09:11:23.510635+00:00,baga na uda na basang bagang natutuda,0,baga,PART,ADV,0.864533662,FALSE,ADV
+29,2026-11-23T09:11:23.510635+00:00,baga na uda na basang bagang natutuda,1,na,ADV,PART,0.897854489,FALSE,PART
+29,2026-11-23T09:11:23.510635+00:00,baga na uda na basang bagang natutuda,2,uda,PRON,VERB,0.699347546,FALSE,VERB
+29,2026-11-23T09:11:23.510635+00:00,baga na uda na basang bagang natutuda,3,na,ADV,ADV,0.977255421,FALSE,ADV
+29,2026-11-23T09:11:23.510635+00:00,baga na uda na basang bagang natutuda,4,basang,ADV,ADV,0.999665704,FALSE,ADV
+29,2026-11-23T09:11:23.510635+00:00,baga na uda na basang bagang natutuda,5,bagang,ADV,ADV,0.995049573,FALSE,ADV
+29,2026-11-23T09:11:23.510635+00:00,baga na uda na basang bagang natutuda,6,natutuda,VERB,VERB,0.999785965,TRUE,VERB
+30,2026-11-23T09:12:47.484288+00:00,"magbayle kang baga na uda udma,",0,magbayle,VERB,VERB,0.998567143,TRUE,VERB
+30,2026-11-23T09:12:47.484288+00:00,"magbayle kang baga na uda udma,",1,kang,ADP,PRON,0.595467326,FALSE,PRON
+30,2026-11-23T09:12:47.484288+00:00,"magbayle kang baga na uda udma,",2,baga,PART,ADV,0.746779047,FALSE,ADV
+30,2026-11-23T09:12:47.484288+00:00,"magbayle kang baga na uda udma,",3,na,ADV,PART,0.948637102,FALSE,PART
+30,2026-11-23T09:12:47.484288+00:00,"magbayle kang baga na uda udma,",4,uda,VERB,VERB,0.969942881,FALSE,VERB
+30,2026-11-23T09:12:47.484288+00:00,"magbayle kang baga na uda udma,",5,udma,NOUN,NOUN,0.731238909,FALSE,NOUN
+30,2026-11-23T09:12:47.484288+00:00,"magbayle kang baga na uda udma,",6,",",PUNCT,PUNCT,0.999998518,FALSE,PUNCT
+31,2026-11-23T09:14:10.975094+00:00,Kiisay Adi  Iton  Adto na kapot kapot kong papel,0,Kiisay,PRON,PRON,0.98410308,FALSE,PRON
+31,2026-11-23T09:14:10.975094+00:00,Kiisay Adi  Iton  Adto na kapot kapot kong papel,1,Adi,PRON,PRON,0.992466026,FALSE,PRON
+31,2026-11-23T09:14:10.975094+00:00,Kiisay Adi  Iton  Adto na kapot kapot kong papel,2,Iton,PRON,PRON,0.983591687,FALSE,PRON
+31,2026-11-23T09:14:10.975094+00:00,Kiisay Adi  Iton  Adto na kapot kapot kong papel,3,Adto,PRON,PRON,0.897531604,FALSE,PRON
+31,2026-11-23T09:14:10.975094+00:00,Kiisay Adi  Iton  Adto na kapot kapot kong papel,4,na,PART,PART,0.990955852,FALSE,PART
+31,2026-11-23T09:14:10.975094+00:00,Kiisay Adi  Iton  Adto na kapot kapot kong papel,5,kapot,NOUN,VERB,0.644144642,TRUE,VERB
+31,2026-11-23T09:14:10.975094+00:00,Kiisay Adi  Iton  Adto na kapot kapot kong papel,6,kapot,ADP,VERB,0.691253672,TRUE,VERB
+31,2026-11-23T09:14:10.975094+00:00,Kiisay Adi  Iton  Adto na kapot kapot kong papel,7,kong,PRON,PRON,0.968344553,FALSE,PRON
+31,2026-11-23T09:14:10.975094+00:00,Kiisay Adi  Iton  Adto na kapot kapot kong papel,8,papel,NOUN,NOUN,0.971743181,FALSE,NOUN
+32,2026-11-23T09:19:11.471372+00:00,Adi ritratu di pirmi ding nababayad dawa sari,0,Adi,PRON,PRON,0.99907031,FALSE,PRON
+32,2026-11-23T09:19:11.471372+00:00,Adi ritratu di pirmi ding nababayad dawa sari,1,ritratu,VERB,NOUN,0.627334781,FALSE,NOUN
+32,2026-11-23T09:19:11.471372+00:00,Adi ritratu di pirmi ding nababayad dawa sari,2,di,PART,PART,0.999228234,FALSE,PART
+32,2026-11-23T09:19:11.471372+00:00,Adi ritratu di pirmi ding nababayad dawa sari,3,pirmi,ADV,ADV,0.999858841,FALSE,ADV
+32,2026-11-23T09:19:11.471372+00:00,Adi ritratu di pirmi ding nababayad dawa sari,4,ding,PRON,DET,0.425695216,FALSE,PRON
+32,2026-11-23T09:19:11.471372+00:00,Adi ritratu di pirmi ding nababayad dawa sari,5,nababayad,VERB,VERB,0.999997506,FALSE,VERB
+32,2026-11-23T09:19:11.471372+00:00,Adi ritratu di pirmi ding nababayad dawa sari,6,dawa,SCONJ,SCONJ,0.999800657,FALSE,SCONJ
+32,2026-11-23T09:19:11.471372+00:00,Adi ritratu di pirmi ding nababayad dawa sari,7,sari,PRON,ADV,0.925739819,FALSE,ADV
+33,2026-11-23T09:21:27.860415+00:00,Diri rarayu ta agku nananaklut na Agila,0,Diri,PART,PART,0.999645628,FALSE,PART
+33,2026-11-23T09:21:27.860415+00:00,Diri rarayu ta agku nananaklut na Agila,1,rarayu,VERB,VERB,0.660621272,TRUE,VERB
+33,2026-11-23T09:21:27.860415+00:00,Diri rarayu ta agku nananaklut na Agila,2,ta,SCONJ,SCONJ,0.999245739,FALSE,SCONJ
+33,2026-11-23T09:21:27.860415+00:00,Diri rarayu ta agku nananaklut na Agila,3,agku,VERB,VERB,0.999704471,FALSE,VERB
+33,2026-11-23T09:21:27.860415+00:00,Diri rarayu ta agku nananaklut na Agila,4,nananaklut,ADJ,VERB,0.472000093,TRUE,VERB
+33,2026-11-23T09:21:27.860415+00:00,Diri rarayu ta agku nananaklut na Agila,5,na,PART,PART,0.756465573,FALSE,PART
+33,2026-11-23T09:21:27.860415+00:00,Diri rarayu ta agku nananaklut na Agila,6,Agila,PROPN,NOUN,0.956590091,TRUE,NOUN
+34,2026-11-23T09:23:18.175753+00:00,"amu, pariyo kitang sadi, ag nganing makalikay kita sadi",0,amu,PRON,ADV,0.633659251,FALSE,ADV
+34,2026-11-23T09:23:18.175753+00:00,"amu, pariyo kitang sadi, ag nganing makalikay kita sadi",1,",",PUNCT,PUNCT,0.999995492,FALSE,PUNCT
+34,2026-11-23T09:23:18.175753+00:00,"amu, pariyo kitang sadi, ag nganing makalikay kita sadi",2,pariyo,ADV,ADJ,0.440995907,FALSE,ADJ
+34,2026-11-23T09:23:18.175753+00:00,"amu, pariyo kitang sadi, ag nganing makalikay kita sadi",3,kitang,PRON,PRON,0.987386754,FALSE,PRON
+34,2026-11-23T09:23:18.175753+00:00,"amu, pariyo kitang sadi, ag nganing makalikay kita sadi",4,sadi,PRON,ADV,0.524177185,FALSE,ADV
+34,2026-11-23T09:23:18.175753+00:00,"amu, pariyo kitang sadi, ag nganing makalikay kita sadi",5,",",PUNCT,PUNCT,0.999971355,FALSE,PUNCT
+34,2026-11-23T09:23:18.175753+00:00,"amu, pariyo kitang sadi, ag nganing makalikay kita sadi",6,ag,CCONJ,CCONJ,0.999989711,FALSE,CCONJ
+34,2026-11-23T09:23:18.175753+00:00,"amu, pariyo kitang sadi, ag nganing makalikay kita sadi",7,nganing,SCONJ,SCONJ,0.999511811,FALSE,SCONJ
+34,2026-11-23T09:23:18.175753+00:00,"amu, pariyo kitang sadi, ag nganing makalikay kita sadi",8,makalikay,VERB,VERB,0.999981968,FALSE,VERB
+34,2026-11-23T09:23:18.175753+00:00,"amu, pariyo kitang sadi, ag nganing makalikay kita sadi",9,kita,PRON,PRON,0.999457937,FALSE,PRON
+34,2026-11-23T09:23:18.175753+00:00,"amu, pariyo kitang sadi, ag nganing makalikay kita sadi",10,sadi,ADP,PRON,0.725371747,FALSE,PRON
+35,2026-11-23T09:24:40.739199+00:00,naganniningal adto sadto kadlagan.,0,naganniningal,VERB,VERB,0.824377121,TRUE,VERB
+35,2026-11-23T09:24:40.739199+00:00,naganniningal adto sadto kadlagan.,1,adto,PRON,PRON,0.958976248,FALSE,PRON
+35,2026-11-23T09:24:40.739199+00:00,naganniningal adto sadto kadlagan.,2,sadto,ADP,ADP,0.999971245,FALSE,ADP
+35,2026-11-23T09:24:40.739199+00:00,naganniningal adto sadto kadlagan.,3,kadlagan,NOUN,NOUN,0.998825058,FALSE,NOUN
+35,2026-11-23T09:24:40.739199+00:00,naganniningal adto sadto kadlagan.,4,.,PUNCT,PUNCT,0.999989582,FALSE,PUNCT
+36,2026-11-24T04:37:00.228655+00:00,Lukso sadi  lukso sadtu,0,Lukso,NOUN,VERB,0.813869704,TRUE,VERB
+36,2026-11-24T04:37:00.228655+00:00,Lukso sadi  lukso sadtu,1,sadi,ADP,ADV,0.961374856,FALSE,ADV
+36,2026-11-24T04:37:00.228655+00:00,Lukso sadi  lukso sadtu,2,lukso,NOUN,VERB,0.996730578,TRUE,VERB
+36,2026-11-24T04:37:00.228655+00:00,Lukso sadi  lukso sadtu,3,sadtu,ADP,ADV,0.96607122,FALSE,ADV
+37,2026-11-24T04:40:11.297155+00:00,taono uda sadi ta pirme kitang nagtatanaw,0,taono,ADV,ADV,0.847938084,TRUE,ADV
+37,2026-11-24T04:40:11.297155+00:00,taono uda sadi ta pirme kitang nagtatanaw,1,uda,VERB,VERB,0.998640796,FALSE,VERB
+37,2026-11-24T04:40:11.297155+00:00,taono uda sadi ta pirme kitang nagtatanaw,2,sadi,PRON,ADV,0.846708481,FALSE,ADV
+37,2026-11-24T04:40:11.297155+00:00,taono uda sadi ta pirme kitang nagtatanaw,3,ta,SCONJ,SCONJ,0.986961802,FALSE,SCONJ
+37,2026-11-24T04:40:11.297155+00:00,taono uda sadi ta pirme kitang nagtatanaw,4,pirme,ADV,ADV,0.950370301,FALSE,ADV
+37,2026-11-24T04:40:11.297155+00:00,taono uda sadi ta pirme kitang nagtatanaw,5,kitang,PRON,PRON,0.999188299,FALSE,PRON
+37,2026-11-24T04:40:11.297155+00:00,taono uda sadi ta pirme kitang nagtatanaw,6,nagtatanaw,VERB,VERB,0.999994936,FALSE,VERB
+38,2026-11-24T04:42:16.520231+00:00,ngalas su sawa ku kusog na dara kadi.,0,ngalas,ADV,ADJ,0.456484568,FALSE,ADJ
+38,2026-11-24T04:42:16.520231+00:00,ngalas su sawa ku kusog na dara kadi.,1,su,DET,DET,0.999689949,FALSE,DET
+38,2026-11-24T04:42:16.520231+00:00,ngalas su sawa ku kusog na dara kadi.,2,sawa,NOUN,NOUN,0.929296198,FALSE,NOUN
+38,2026-11-24T04:42:16.520231+00:00,ngalas su sawa ku kusog na dara kadi.,3,ku,ADP,ADP,0.996584327,FALSE,ADP
+38,2026-11-24T04:42:16.520231+00:00,ngalas su sawa ku kusog na dara kadi.,4,kusog,NOUN,NOUN,0.994916767,FALSE,NOUN
+38,2026-11-24T04:42:16.520231+00:00,ngalas su sawa ku kusog na dara kadi.,5,na,PART,PART,0.815415185,FALSE,PART
+38,2026-11-24T04:42:16.520231+00:00,ngalas su sawa ku kusog na dara kadi.,6,dara,NOUN,VERB,0.751776185,FALSE,VERB
+38,2026-11-24T04:42:16.520231+00:00,ngalas su sawa ku kusog na dara kadi.,7,kadi,PRON,PRON,0.999257472,FALSE,PRON
+38,2026-11-24T04:42:16.520231+00:00,ngalas su sawa ku kusog na dara kadi.,8,.,PUNCT,PUNCT,0.999995643,FALSE,PUNCT
+39,2026-11-24T04:43:14.997056+00:00,Purbaran ta adi sunod na gigibuwun,0,Purbaran,VERB,VERB,0.930884184,FALSE,VERB
+39,2026-11-24T04:43:14.997056+00:00,Purbaran ta adi sunod na gigibuwun,1,ta,PRON,PRON,0.490867003,FALSE,PRON
+39,2026-11-24T04:43:14.997056+00:00,Purbaran ta adi sunod na gigibuwun,2,adi,PRON,PRON,0.99880355,FALSE,PRON
+39,2026-11-24T04:43:14.997056+00:00,Purbaran ta adi sunod na gigibuwun,3,sunod,ADJ,ADJ,0.982884304,FALSE,ADJ
+39,2026-11-24T04:43:14.997056+00:00,Purbaran ta adi sunod na gigibuwun,4,na,PART,PART,0.997917622,FALSE,PART
+39,2026-11-24T04:43:14.997056+00:00,Purbaran ta adi sunod na gigibuwun,5,gigibuwun,VERB,VERB,0.553412304,FALSE,VERB
+40,2026-11-24T04:49:02.293365+00:00,bagana adto langit kanako,0,bagana,ADV,ADV,0.99780345,FALSE,ADV
+40,2026-11-24T04:49:02.293365+00:00,bagana adto langit kanako,1,adto,PRON,PRON,0.910250718,FALSE,PRON
+40,2026-11-24T04:49:02.293365+00:00,bagana adto langit kanako,2,langit,ADJ,NOUN,0.473479951,FALSE,NOUN
+40,2026-11-24T04:49:02.293365+00:00,bagana adto langit kanako,3,kanako,PRON,PRON,0.999977755,FALSE,PRON
+41,2026-11-24T04:51:49.842315+00:00,Mayna! Ta magadal kita.,0,Mayna,INTJ,INTJ,0.947989335,FALSE,INTJ
+41,2026-11-24T04:51:49.842315+00:00,Mayna! Ta magadal kita.,1,!,PUNCT,PUNCT,0.999871652,FALSE,PUNCT
+41,2026-11-24T04:51:49.842315+00:00,Mayna! Ta magadal kita.,2,Ta,SCONJ,SCONJ,0.997056616,FALSE,SCONJ
+41,2026-11-24T04:51:49.842315+00:00,Mayna! Ta magadal kita.,3,magadal,ADJ,VERB,0.357400185,TRUE,VERB
+41,2026-11-24T04:51:49.842315+00:00,Mayna! Ta magadal kita.,4,kita,PRON,PRON,0.991258909,FALSE,PRON
+41,2026-11-24T04:51:49.842315+00:00,Mayna! Ta magadal kita.,5,.,PUNCT,PUNCT,0.999995461,FALSE,PUNCT
+42,2026-11-24T04:58:28.229018+00:00,"Sa init ka alduw giyapun, liwanag galin sadi.",0,Sa,ADP,ADP,0.999999475,FALSE,ADP
+42,2026-11-24T04:58:28.229018+00:00,"Sa init ka alduw giyapun, liwanag galin sadi.",1,init,NOUN,NOUN,0.996278454,FALSE,NOUN
+42,2026-11-24T04:58:28.229018+00:00,"Sa init ka alduw giyapun, liwanag galin sadi.",2,ka,ADP,ADP,0.999794695,FALSE,ADP
+42,2026-11-24T04:58:28.229018+00:00,"Sa init ka alduw giyapun, liwanag galin sadi.",3,alduw,NOUN,NOUN,0.999783421,FALSE,NOUN
+42,2026-11-24T04:58:28.229018+00:00,"Sa init ka alduw giyapun, liwanag galin sadi.",4,giyapun,VERB,ADV,0.537574299,TRUE,ADV
+42,2026-11-24T04:58:28.229018+00:00,"Sa init ka alduw giyapun, liwanag galin sadi.",5,",",PUNCT,PUNCT,0.999980421,FALSE,PUNCT
+42,2026-11-24T04:58:28.229018+00:00,"Sa init ka alduw giyapun, liwanag galin sadi.",6,liwanag,NOUN,NOUN,0.774726872,FALSE,NOUN
+42,2026-11-24T04:58:28.229018+00:00,"Sa init ka alduw giyapun, liwanag galin sadi.",7,galin,VERB,PART,0.97626632,FALSE,ADP
+42,2026-11-24T04:58:28.229018+00:00,"Sa init ka alduw giyapun, liwanag galin sadi.",8,sadi,ADV,ADV,0.951804982,FALSE,PRON
+42,2026-11-24T04:58:28.229018+00:00,"Sa init ka alduw giyapun, liwanag galin sadi.",9,.,PUNCT,PUNCT,0.999993486,FALSE,PUNCT
+43,2026-11-24T05:01:27.755233+00:00,libro ngani agko nalulumos sa tubig paraw na matuod,0,libro,NOUN,NOUN,0.491998773,FALSE,NOUN
+43,2026-11-24T05:01:27.755233+00:00,libro ngani agko nalulumos sa tubig paraw na matuod,1,ngani,PART,PART,0.998705449,FALSE,PART
+43,2026-11-24T05:01:27.755233+00:00,libro ngani agko nalulumos sa tubig paraw na matuod,2,agko,VERB,VERB,0.999944296,FALSE,VERB
+43,2026-11-24T05:01:27.755233+00:00,libro ngani agko nalulumos sa tubig paraw na matuod,3,nalulumos,VERB,VERB,0.998285885,TRUE,VERB
+43,2026-11-24T05:01:27.755233+00:00,libro ngani agko nalulumos sa tubig paraw na matuod,4,sa,ADP,ADP,0.999757044,FALSE,ADP
+43,2026-11-24T05:01:27.755233+00:00,libro ngani agko nalulumos sa tubig paraw na matuod,5,tubig,NOUN,NOUN,0.999746,FALSE,NOUN
+43,2026-11-24T05:01:27.755233+00:00,libro ngani agko nalulumos sa tubig paraw na matuod,6,paraw,NOUN,NOUN,0.840567386,TRUE,PART
+43,2026-11-24T05:01:27.755233+00:00,libro ngani agko nalulumos sa tubig paraw na matuod,7,na,PART,PART,0.999711375,FALSE,PART
+43,2026-11-24T05:01:27.755233+00:00,libro ngani agko nalulumos sa tubig paraw na matuod,8,matuod,ADJ,ADJ,0.500197332,FALSE,ADJ
+44,2026-11-24T05:07:37.532129+00:00,Diri nagibu sa tama Uda sinurat,0,Diri,PART,PART,0.999710751,FALSE,PART
+44,2026-11-24T05:07:37.532129+00:00,Diri nagibu sa tama Uda sinurat,1,nagibu,VERB,VERB,0.999999743,FALSE,VERB
+44,2026-11-24T05:07:37.532129+00:00,Diri nagibu sa tama Uda sinurat,2,sa,ADP,ADP,0.999887328,FALSE,ADP
+44,2026-11-24T05:07:37.532129+00:00,Diri nagibu sa tama Uda sinurat,3,tama,ADJ,ADJ,0.95399122,FALSE,ADJ
+44,2026-11-24T05:07:37.532129+00:00,Diri nagibu sa tama Uda sinurat,4,Uda,VERB,VERB,0.934041206,FALSE,VERB
+44,2026-11-24T05:07:37.532129+00:00,Diri nagibu sa tama Uda sinurat,5,sinurat,NOUN,NOUN,0.84882613,FALSE,VERB
+45,2026-11-24T05:13:01.451752+00:00,kamaturan saka paggibo ka promesa usad uyan na dahilan ngani kita ngamin padagos na mabuway kin maray.,0,kamaturan,NOUN,NOUN,0.980852828,FALSE,NOUN
+45,2026-11-24T05:13:01.451752+00:00,kamaturan saka paggibo ka promesa usad uyan na dahilan ngani kita ngamin padagos na mabuway kin maray.,1,saka,CCONJ,CCONJ,0.999819044,FALSE,CCONJ
+45,2026-11-24T05:13:01.451752+00:00,kamaturan saka paggibo ka promesa usad uyan na dahilan ngani kita ngamin padagos na mabuway kin maray.,2,paggibo,NOUN,NOUN,0.955014402,FALSE,NOUN
+45,2026-11-24T05:13:01.451752+00:00,kamaturan saka paggibo ka promesa usad uyan na dahilan ngani kita ngamin padagos na mabuway kin maray.,3,ka,ADP,ADP,0.959229467,FALSE,ADP
+45,2026-11-24T05:13:01.451752+00:00,kamaturan saka paggibo ka promesa usad uyan na dahilan ngani kita ngamin padagos na mabuway kin maray.,4,promesa,NOUN,NOUN,0.999837608,TRUE,NOUN
+45,2026-11-24T05:13:01.451752+00:00,kamaturan saka paggibo ka promesa usad uyan na dahilan ngani kita ngamin padagos na mabuway kin maray.,5,usad,NUM,NUM,0.997660447,FALSE,NUM
+45,2026-11-24T05:13:01.451752+00:00,kamaturan saka paggibo ka promesa usad uyan na dahilan ngani kita ngamin padagos na mabuway kin maray.,6,uyan,PRON,PRON,0.968778073,FALSE,PRON
+45,2026-11-24T05:13:01.451752+00:00,kamaturan saka paggibo ka promesa usad uyan na dahilan ngani kita ngamin padagos na mabuway kin maray.,7,na,ADV,PART,0.749815888,FALSE,PART
+45,2026-11-24T05:13:01.451752+00:00,kamaturan saka paggibo ka promesa usad uyan na dahilan ngani kita ngamin padagos na mabuway kin maray.,8,dahilan,PRON,NOUN,0.781291936,FALSE,NOUN
+45,2026-11-24T05:13:01.451752+00:00,kamaturan saka paggibo ka promesa usad uyan na dahilan ngani kita ngamin padagos na mabuway kin maray.,9,ngani,PART,PART,0.999126018,FALSE,PART
+45,2026-11-24T05:13:01.451752+00:00,kamaturan saka paggibo ka promesa usad uyan na dahilan ngani kita ngamin padagos na mabuway kin maray.,10,kita,PRON,PRON,0.996169295,FALSE,PRON
+45,2026-11-24T05:13:01.451752+00:00,kamaturan saka paggibo ka promesa usad uyan na dahilan ngani kita ngamin padagos na mabuway kin maray.,11,ngamin,PRON,PRON,0.982587552,FALSE,PRON
+45,2026-11-24T05:13:01.451752+00:00,kamaturan saka paggibo ka promesa usad uyan na dahilan ngani kita ngamin padagos na mabuway kin maray.,12,padagos,ADV,ADV,0.953123017,FALSE,ADV
+45,2026-11-24T05:13:01.451752+00:00,kamaturan saka paggibo ka promesa usad uyan na dahilan ngani kita ngamin padagos na mabuway kin maray.,13,na,PART,PART,0.999962241,FALSE,PART
+45,2026-11-24T05:13:01.451752+00:00,kamaturan saka paggibo ka promesa usad uyan na dahilan ngani kita ngamin padagos na mabuway kin maray.,14,mabuway,VERB,VERB,0.596429443,FALSE,VERB
+45,2026-11-24T05:13:01.451752+00:00,kamaturan saka paggibo ka promesa usad uyan na dahilan ngani kita ngamin padagos na mabuway kin maray.,15,kin,SCONJ,SCONJ,0.997600001,FALSE,ADP
+45,2026-11-24T05:13:01.451752+00:00,kamaturan saka paggibo ka promesa usad uyan na dahilan ngani kita ngamin padagos na mabuway kin maray.,16,maray,ADJ,ADJ,0.700434468,FALSE,ADJ
+45,2026-11-24T05:13:01.451752+00:00,kamaturan saka paggibo ka promesa usad uyan na dahilan ngani kita ngamin padagos na mabuway kin maray.,17,.,PUNCT,PUNCT,0.999983706,FALSE,PUNCT
+46,2026-11-24T05:14:06.334054+00:00,Isay su ngud niyang nagtatrabawo?,0,Isay,PRON,PRON,0.98784023,FALSE,PRON
+46,2026-11-24T05:14:06.334054+00:00,Isay su ngud niyang nagtatrabawo?,1,su,DET,DET,0.999877679,FALSE,DET
+46,2026-11-24T05:14:06.334054+00:00,Isay su ngud niyang nagtatrabawo?,2,ngud,ADV,NOUN,0.354677033,FALSE,NOUN
+46,2026-11-24T05:14:06.334054+00:00,Isay su ngud niyang nagtatrabawo?,3,niyang,PRON,PRON,0.999982387,FALSE,PRON
+46,2026-11-24T05:14:06.334054+00:00,Isay su ngud niyang nagtatrabawo?,4,nagtatrabawo,VERB,VERB,0.999993643,TRUE,VERB
+46,2026-11-24T05:14:06.334054+00:00,Isay su ngud niyang nagtatrabawo?,5,?,PUNCT,PUNCT,0.999869766,FALSE,PUNCT
+47,2026-11-24T05:16:07.770562+00:00,Amay ining nasabak sa trabawo ta nagraan tulos si tatay nira.,0,Amay,ADV,SCONJ,0.301825118,FALSE,ADV
+47,2026-11-24T05:16:07.770562+00:00,Amay ining nasabak sa trabawo ta nagraan tulos si tatay nira.,1,ining,VERB,PRON,0.811937587,FALSE,PRON
+47,2026-11-24T05:16:07.770562+00:00,Amay ining nasabak sa trabawo ta nagraan tulos si tatay nira.,2,nasabak,VERB,VERB,0.980935122,TRUE,VERB
+47,2026-11-24T05:16:07.770562+00:00,Amay ining nasabak sa trabawo ta nagraan tulos si tatay nira.,3,sa,ADP,ADP,0.999997627,FALSE,ADP
+47,2026-11-24T05:16:07.770562+00:00,Amay ining nasabak sa trabawo ta nagraan tulos si tatay nira.,4,trabawo,NOUN,NOUN,0.999972915,TRUE,NOUN
+47,2026-11-24T05:16:07.770562+00:00,Amay ining nasabak sa trabawo ta nagraan tulos si tatay nira.,5,ta,SCONJ,SCONJ,0.998659588,FALSE,SCONJ
+47,2026-11-24T05:16:07.770562+00:00,Amay ining nasabak sa trabawo ta nagraan tulos si tatay nira.,6,nagraan,VERB,VERB,0.999993008,FALSE,VERB
+47,2026-11-24T05:16:07.770562+00:00,Amay ining nasabak sa trabawo ta nagraan tulos si tatay nira.,7,tulos,ADV,ADV,0.999831602,FALSE,ADV
+47,2026-11-24T05:16:07.770562+00:00,Amay ining nasabak sa trabawo ta nagraan tulos si tatay nira.,8,si,DET,DET,0.999974589,FALSE,DET
+47,2026-11-24T05:16:07.770562+00:00,Amay ining nasabak sa trabawo ta nagraan tulos si tatay nira.,9,tatay,NOUN,NOUN,0.999961145,FALSE,NOUN
+47,2026-11-24T05:16:07.770562+00:00,Amay ining nasabak sa trabawo ta nagraan tulos si tatay nira.,10,nira,PRON,PRON,0.999861793,FALSE,PRON
+47,2026-11-24T05:16:07.770562+00:00,Amay ining nasabak sa trabawo ta nagraan tulos si tatay nira.,11,.,PUNCT,PUNCT,0.999994525,FALSE,PUNCT
+48,2026-11-24T05:18:04.025803+00:00,Naisiyan niyang uda gagamiton si John sadto programang aatendiran,0,Naisiyan,VERB,VERB,0.999406694,FALSE,VERB
+48,2026-11-24T05:18:04.025803+00:00,Naisiyan niyang uda gagamiton si John sadto programang aatendiran,1,niyang,PRON,PRON,0.998315924,FALSE,PRON
+48,2026-11-24T05:18:04.025803+00:00,Naisiyan niyang uda gagamiton si John sadto programang aatendiran,2,uda,VERB,VERB,0.997299705,FALSE,VERB
+48,2026-11-24T05:18:04.025803+00:00,Naisiyan niyang uda gagamiton si John sadto programang aatendiran,3,gagamiton,VERB,VERB,0.81431656,FALSE,VERB
+48,2026-11-24T05:18:04.025803+00:00,Naisiyan niyang uda gagamiton si John sadto programang aatendiran,4,si,DET,DET,0.793910382,FALSE,DET
+48,2026-11-24T05:18:04.025803+00:00,Naisiyan niyang uda gagamiton si John sadto programang aatendiran,5,John,PROPN,PROPN,0.999994291,TRUE,PROPN
+48,2026-11-24T05:18:04.025803+00:00,Naisiyan niyang uda gagamiton si John sadto programang aatendiran,6,sadto,ADP,ADP,0.992452745,FALSE,ADP
+48,2026-11-24T05:18:04.025803+00:00,Naisiyan niyang uda gagamiton si John sadto programang aatendiran,7,programang,ADJ,NOUN,0.489700531,TRUE,NOUN
+48,2026-11-24T05:18:04.025803+00:00,Naisiyan niyang uda gagamiton si John sadto programang aatendiran,8,aatendiran,NOUN,VERB,0.949254232,TRUE,VERB
+49,2026-11-24T05:19:25.896382+00:00,bagana uda kita utang na boot,0,bagana,ADV,PART,0.999837095,FALSE,ADV
+49,2026-11-24T05:19:25.896382+00:00,bagana uda kita utang na boot,1,uda,VERB,VERB,0.999390343,FALSE,VERB
+49,2026-11-24T05:19:25.896382+00:00,bagana uda kita utang na boot,2,kita,PRON,PRON,0.994313463,FALSE,PRON
+49,2026-11-24T05:19:25.896382+00:00,bagana uda kita utang na boot,3,utang,NOUN,NOUN,0.966274761,FALSE,NOUN
+49,2026-11-24T05:19:25.896382+00:00,bagana uda kita utang na boot,4,na,PART,PART,0.986179643,FALSE,PART
+49,2026-11-24T05:19:25.896382+00:00,bagana uda kita utang na boot,5,boot,NOUN,NOUN,0.997100044,FALSE,NOUN
+50,2026-11-24T05:20:20.324486+00:00,Silngan ta adi ritratu.,0,Silngan,VERB,VERB,0.94462223,FALSE,VERB
+50,2026-11-24T05:20:20.324486+00:00,Silngan ta adi ritratu.,1,ta,PRON,PRON,0.792362924,FALSE,PRON
+50,2026-11-24T05:20:20.324486+00:00,Silngan ta adi ritratu.,2,adi,PRON,PRON,0.951049292,FALSE,PRON
+50,2026-11-24T05:20:20.324486+00:00,Silngan ta adi ritratu.,3,ritratu,NOUN,NOUN,0.944101361,FALSE,NOUN
+50,2026-11-24T05:20:20.324486+00:00,Silngan ta adi ritratu.,4,.,PUNCT,PUNCT,0.999993816,FALSE,PUNCT
+51,2026-11-24T05:22:23.976609+00:00,diri payka nakaiyan sadtu pitong dagat ag magbaklay kanda sari,0,diri,PART,PART,0.998981017,FALSE,PART
+51,2026-11-24T05:22:23.976609+00:00,diri payka nakaiyan sadtu pitong dagat ag magbaklay kanda sari,1,payka,PRON,ADV,0.421280902,TRUE,PRON
+51,2026-11-24T05:22:23.976609+00:00,diri payka nakaiyan sadtu pitong dagat ag magbaklay kanda sari,2,nakaiyan,VERB,VERB,0.999995863,FALSE,VERB
+51,2026-11-24T05:22:23.976609+00:00,diri payka nakaiyan sadtu pitong dagat ag magbaklay kanda sari,3,sadtu,ADP,ADP,0.995774871,FALSE,ADP
+51,2026-11-24T05:22:23.976609+00:00,diri payka nakaiyan sadtu pitong dagat ag magbaklay kanda sari,4,pitong,NOUN,NUM,0.990970999,TRUE,NUM
+51,2026-11-24T05:22:23.976609+00:00,diri payka nakaiyan sadtu pitong dagat ag magbaklay kanda sari,5,dagat,NOUN,NOUN,0.973077558,FALSE,NOUN
+51,2026-11-24T05:22:23.976609+00:00,diri payka nakaiyan sadtu pitong dagat ag magbaklay kanda sari,6,ag,CCONJ,CCONJ,0.999984764,FALSE,CCONJ
+51,2026-11-24T05:22:23.976609+00:00,diri payka nakaiyan sadtu pitong dagat ag magbaklay kanda sari,7,magbaklay,VERB,VERB,0.999236375,TRUE,VERB
+51,2026-11-24T05:22:23.976609+00:00,diri payka nakaiyan sadtu pitong dagat ag magbaklay kanda sari,8,kanda,PRON,ADP,0.990905563,FALSE,ADP
+51,2026-11-24T05:22:23.976609+00:00,diri payka nakaiyan sadtu pitong dagat ag magbaklay kanda sari,9,sari,PRON,ADV,0.819520783,FALSE,ADV
+52,2026-11-24T05:31:12.894906+00:00,Uda si nanay ni Victor  natagak sirang magngud,0,Uda,VERB,VERB,0.998659765,FALSE,VERB
+52,2026-11-24T05:31:12.894906+00:00,Uda si nanay ni Victor  natagak sirang magngud,1,si,DET,DET,0.999687553,FALSE,DET
+52,2026-11-24T05:31:12.894906+00:00,Uda si nanay ni Victor  natagak sirang magngud,2,nanay,NOUN,NOUN,0.999884308,FALSE,NOUN
+52,2026-11-24T05:31:12.894906+00:00,Uda si nanay ni Victor  natagak sirang magngud,3,ni,ADP,ADP,0.864985912,FALSE,ADP
+52,2026-11-24T05:31:12.894906+00:00,Uda si nanay ni Victor  natagak sirang magngud,4,Victor,PROPN,PROPN,0.999749529,TRUE,PROPN
+52,2026-11-24T05:31:12.894906+00:00,Uda si nanay ni Victor  natagak sirang magngud,5,natagak,VERB,VERB,0.999060432,TRUE,VERB
+52,2026-11-24T05:31:12.894906+00:00,Uda si nanay ni Victor  natagak sirang magngud,6,sirang,PRON,PRON,0.999784805,FALSE,PRON
+52,2026-11-24T05:31:12.894906+00:00,Uda si nanay ni Victor  natagak sirang magngud,7,magngud,VERB,NOUN,0.991354444,TRUE,NOUN
+53,2026-11-24T05:35:23.766555+00:00,Adi  Iton  Adto  na supong kong relo itinao kanako ni Ana,0,Adi,PRON,PRON,0.998223584,FALSE,PRON
+53,2026-11-24T05:35:23.766555+00:00,Adi  Iton  Adto  na supong kong relo itinao kanako ni Ana,1,Iton,PRON,PRON,0.968871388,FALSE,PRON
+53,2026-11-24T05:35:23.766555+00:00,Adi  Iton  Adto  na supong kong relo itinao kanako ni Ana,2,Adto,PRON,PRON,0.943238034,FALSE,PRON
+53,2026-11-24T05:35:23.766555+00:00,Adi  Iton  Adto  na supong kong relo itinao kanako ni Ana,3,na,ADV,PART,0.629850265,FALSE,PART
+53,2026-11-24T05:35:23.766555+00:00,Adi  Iton  Adto  na supong kong relo itinao kanako ni Ana,4,supong,ADJ,VERB,0.800238104,FALSE,VERB
+53,2026-11-24T05:35:23.766555+00:00,Adi  Iton  Adto  na supong kong relo itinao kanako ni Ana,5,kong,PRON,PRON,0.993181933,FALSE,PRON
+53,2026-11-24T05:35:23.766555+00:00,Adi  Iton  Adto  na supong kong relo itinao kanako ni Ana,6,relo,NOUN,NOUN,0.981936904,TRUE,NOUN
+53,2026-11-24T05:35:23.766555+00:00,Adi  Iton  Adto  na supong kong relo itinao kanako ni Ana,7,itinao,VERB,VERB,0.999914656,FALSE,VERB
+53,2026-11-24T05:35:23.766555+00:00,Adi  Iton  Adto  na supong kong relo itinao kanako ni Ana,8,kanako,PRON,PRON,0.999818295,FALSE,PRON
+53,2026-11-24T05:35:23.766555+00:00,Adi  Iton  Adto  na supong kong relo itinao kanako ni Ana,9,ni,ADP,ADP,0.998695926,FALSE,ADP
+53,2026-11-24T05:35:23.766555+00:00,Adi  Iton  Adto  na supong kong relo itinao kanako ni Ana,10,Ana,PROPN,PROPN,0.99988357,FALSE,PROPN
+54,2026-11-24T05:37:04.747228+00:00,Nanggana su igin sadto pangayamon ta matandos iyang magdalagan .,0,Nanggana,VERB,VERB,0.996186743,FALSE,VERB
+54,2026-11-24T05:37:04.747228+00:00,Nanggana su igin sadto pangayamon ta matandos iyang magdalagan .,1,su,DET,DET,0.832695172,FALSE,DET
+54,2026-11-24T05:37:04.747228+00:00,Nanggana su igin sadto pangayamon ta matandos iyang magdalagan .,2,igin,NOUN,NOUN,0.999832401,FALSE,NOUN
+54,2026-11-24T05:37:04.747228+00:00,Nanggana su igin sadto pangayamon ta matandos iyang magdalagan .,3,sadto,ADP,ADP,0.999798373,FALSE,ADP
+54,2026-11-24T05:37:04.747228+00:00,Nanggana su igin sadto pangayamon ta matandos iyang magdalagan .,4,pangayamon,NOUN,NOUN,0.999780348,TRUE,NOUN
+54,2026-11-24T05:37:04.747228+00:00,Nanggana su igin sadto pangayamon ta matandos iyang magdalagan .,5,ta,SCONJ,SCONJ,0.810475052,FALSE,SCONJ
+54,2026-11-24T05:37:04.747228+00:00,Nanggana su igin sadto pangayamon ta matandos iyang magdalagan .,6,matandos,ADJ,ADJ,0.903635687,FALSE,ADJ
+54,2026-11-24T05:37:04.747228+00:00,Nanggana su igin sadto pangayamon ta matandos iyang magdalagan .,7,iyang,PRON,PRON,0.999989959,FALSE,PRON
+54,2026-11-24T05:37:04.747228+00:00,Nanggana su igin sadto pangayamon ta matandos iyang magdalagan .,8,magdalagan,VERB,VERB,0.999834739,FALSE,VERB
+54,2026-11-24T05:37:04.747228+00:00,Nanggana su igin sadto pangayamon ta matandos iyang magdalagan .,9,.,PUNCT,PUNCT,0.9999852,FALSE,PUNCT
+55,2026-11-24T05:38:58.286100+00:00,Sinabiyan sira ku tindero na udma atud su bisekleta sadtu baluy nira.,0,Sinabiyan,VERB,VERB,0.999419274,FALSE,VERB
+55,2026-11-24T05:38:58.286100+00:00,Sinabiyan sira ku tindero na udma atud su bisekleta sadtu baluy nira.,1,sira,PRON,PRON,0.990428209,FALSE,PRON
+55,2026-11-24T05:38:58.286100+00:00,Sinabiyan sira ku tindero na udma atud su bisekleta sadtu baluy nira.,2,ku,ADP,ADP,0.99972527,FALSE,ADP
+55,2026-11-24T05:38:58.286100+00:00,Sinabiyan sira ku tindero na udma atud su bisekleta sadtu baluy nira.,3,tindero,NOUN,NOUN,0.707109415,TRUE,NOUN
+55,2026-11-24T05:38:58.286100+00:00,Sinabiyan sira ku tindero na udma atud su bisekleta sadtu baluy nira.,4,na,PART,PART,0.994639804,FALSE,PART
+55,2026-11-24T05:38:58.286100+00:00,Sinabiyan sira ku tindero na udma atud su bisekleta sadtu baluy nira.,5,udma,ADV,ADV,0.640895899,FALSE,ADV
+55,2026-11-24T05:38:58.286100+00:00,Sinabiyan sira ku tindero na udma atud su bisekleta sadtu baluy nira.,6,atud,PART,VERB,0.281899002,TRUE,VERB
+55,2026-11-24T05:38:58.286100+00:00,Sinabiyan sira ku tindero na udma atud su bisekleta sadtu baluy nira.,7,su,DET,DET,0.999937369,FALSE,DET
+55,2026-11-24T05:38:58.286100+00:00,Sinabiyan sira ku tindero na udma atud su bisekleta sadtu baluy nira.,8,bisekleta,NOUN,NOUN,0.997003909,TRUE,NOUN
+55,2026-11-24T05:38:58.286100+00:00,Sinabiyan sira ku tindero na udma atud su bisekleta sadtu baluy nira.,9,sadtu,ADP,ADP,0.999152589,FALSE,ADP
+55,2026-11-24T05:38:58.286100+00:00,Sinabiyan sira ku tindero na udma atud su bisekleta sadtu baluy nira.,10,baluy,NOUN,NOUN,0.999992443,FALSE,NOUN
+55,2026-11-24T05:38:58.286100+00:00,Sinabiyan sira ku tindero na udma atud su bisekleta sadtu baluy nira.,11,nira,PRON,PRON,0.999905683,FALSE,PRON
+55,2026-11-24T05:38:58.286100+00:00,Sinabiyan sira ku tindero na udma atud su bisekleta sadtu baluy nira.,12,.,PUNCT,PUNCT,0.999994698,FALSE,PUNCT
+56,2026-11-24T05:39:52.060083+00:00,"kadto, baga na kita bulan",0,kadto,ADV,ADV,0.977710746,FALSE,ADV
+56,2026-11-24T05:39:52.060083+00:00,"kadto, baga na kita bulan",1,",",PUNCT,PUNCT,0.999993185,FALSE,PUNCT
+56,2026-11-24T05:39:52.060083+00:00,"kadto, baga na kita bulan",2,baga,PART,ADV,0.805324618,FALSE,ADV
+56,2026-11-24T05:39:52.060083+00:00,"kadto, baga na kita bulan",3,na,ADV,PART,0.997910229,FALSE,PART
+56,2026-11-24T05:39:52.060083+00:00,"kadto, baga na kita bulan",4,kita,PRON,PRON,0.998707231,FALSE,PRON
+56,2026-11-24T05:39:52.060083+00:00,"kadto, baga na kita bulan",5,bulan,NOUN,NOUN,0.909348416,FALSE,NOUN
+57,2026-11-24T05:41:13.333491+00:00,Padi magtagnaw kita sadtu salug.,0,Padi,PRON,NOUN,0.377647824,FALSE,NOUN
+57,2026-11-24T05:41:13.333491+00:00,Padi magtagnaw kita sadtu salug.,1,magtagnaw,VERB,VERB,0.999996622,TRUE,VERB
+57,2026-11-24T05:41:13.333491+00:00,Padi magtagnaw kita sadtu salug.,2,kita,PRON,PRON,0.999313469,FALSE,PRON
+57,2026-11-24T05:41:13.333491+00:00,Padi magtagnaw kita sadtu salug.,3,sadtu,ADP,ADP,0.998582391,FALSE,ADP
+57,2026-11-24T05:41:13.333491+00:00,Padi magtagnaw kita sadtu salug.,4,salug,NOUN,NOUN,0.99993217,FALSE,NOUN
+57,2026-11-24T05:41:13.333491+00:00,Padi magtagnaw kita sadtu salug.,5,.,PUNCT,PUNCT,0.999991811,FALSE,PUNCT
+58,2026-11-24T05:44:13.482220+00:00,Mayna maglinig na sadi baloy tanganing pagabot ni mama mamuya iya kanato,0,Mayna,VERB,INTJ,0.417291417,FALSE,INTJ
+58,2026-11-24T05:44:13.482220+00:00,Mayna maglinig na sadi baloy tanganing pagabot ni mama mamuya iya kanato,1,maglinig,VERB,VERB,0.985820026,TRUE,VERB
+58,2026-11-24T05:44:13.482220+00:00,Mayna maglinig na sadi baloy tanganing pagabot ni mama mamuya iya kanato,2,na,PART,ADV,0.714923956,FALSE,ADV
+58,2026-11-24T05:44:13.482220+00:00,Mayna maglinig na sadi baloy tanganing pagabot ni mama mamuya iya kanato,3,sadi,ADP,ADP,0.904112624,FALSE,ADP
+58,2026-11-24T05:44:13.482220+00:00,Mayna maglinig na sadi baloy tanganing pagabot ni mama mamuya iya kanato,4,baloy,NOUN,NOUN,0.998855268,FALSE,NOUN
+58,2026-11-24T05:44:13.482220+00:00,Mayna maglinig na sadi baloy tanganing pagabot ni mama mamuya iya kanato,5,tanganing,SCONJ,SCONJ,0.991075257,FALSE,SCONJ
+58,2026-11-24T05:44:13.482220+00:00,Mayna maglinig na sadi baloy tanganing pagabot ni mama mamuya iya kanato,6,pagabot,VERB,NOUN,0.99861685,FALSE,NOUN
+58,2026-11-24T05:44:13.482220+00:00,Mayna maglinig na sadi baloy tanganing pagabot ni mama mamuya iya kanato,7,ni,ADP,ADP,0.999918649,FALSE,ADP
+58,2026-11-24T05:44:13.482220+00:00,Mayna maglinig na sadi baloy tanganing pagabot ni mama mamuya iya kanato,8,mama,NOUN,NOUN,0.993180763,FALSE,NOUN
+58,2026-11-24T05:44:13.482220+00:00,Mayna maglinig na sadi baloy tanganing pagabot ni mama mamuya iya kanato,9,mamuya,ADJ,VERB,0.972192413,FALSE,VERB
+58,2026-11-24T05:44:13.482220+00:00,Mayna maglinig na sadi baloy tanganing pagabot ni mama mamuya iya kanato,10,iya,PRON,PRON,0.999562287,FALSE,PRON
+58,2026-11-24T05:44:13.482220+00:00,Mayna maglinig na sadi baloy tanganing pagabot ni mama mamuya iya kanato,11,kanato,PRON,PRON,0.995061269,FALSE,PRON
+59,2026-11-24T05:48:19.297925+00:00,Su alibangbang linnayug paiyan sadtu maduag na puun sa kawuy.,0,Su,DET,DET,0.998246511,FALSE,DET
+59,2026-11-24T05:48:19.297925+00:00,Su alibangbang linnayug paiyan sadtu maduag na puun sa kawuy.,1,alibangbang,NOUN,NOUN,0.995740108,FALSE,NOUN
+59,2026-11-24T05:48:19.297925+00:00,Su alibangbang linnayug paiyan sadtu maduag na puun sa kawuy.,2,linnayug,VERB,VERB,0.838615438,TRUE,VERB
+59,2026-11-24T05:48:19.297925+00:00,Su alibangbang linnayug paiyan sadtu maduag na puun sa kawuy.,3,paiyan,ADV,ADP,0.919143699,FALSE,ADP
+59,2026-11-24T05:48:19.297925+00:00,Su alibangbang linnayug paiyan sadtu maduag na puun sa kawuy.,4,sadtu,ADP,ADP,0.754759388,FALSE,ADP
+59,2026-11-24T05:48:19.297925+00:00,Su alibangbang linnayug paiyan sadtu maduag na puun sa kawuy.,5,maduag,ADJ,ADJ,0.961062519,FALSE,ADJ
+59,2026-11-24T05:48:19.297925+00:00,Su alibangbang linnayug paiyan sadtu maduag na puun sa kawuy.,6,na,PART,PART,0.994480437,FALSE,PART
+59,2026-11-24T05:48:19.297925+00:00,Su alibangbang linnayug paiyan sadtu maduag na puun sa kawuy.,7,puun,NOUN,NOUN,0.924558271,FALSE,NOUN
+59,2026-11-24T05:48:19.297925+00:00,Su alibangbang linnayug paiyan sadtu maduag na puun sa kawuy.,8,sa,ADP,ADP,0.999998618,FALSE,ADP
+59,2026-11-24T05:48:19.297925+00:00,Su alibangbang linnayug paiyan sadtu maduag na puun sa kawuy.,9,kawuy,NOUN,NOUN,0.999873701,FALSE,NOUN
+59,2026-11-24T05:48:19.297925+00:00,Su alibangbang linnayug paiyan sadtu maduag na puun sa kawuy.,10,.,PUNCT,PUNCT,0.999994072,FALSE,PUNCT
+60,2026-11-24T05:50:08.739858+00:00,Nakakaubos sa limang gatas adto ngod kong kauriyan.,0,Nakakaubos,VERB,VERB,0.999581466,TRUE,VERB
+60,2026-11-24T05:50:08.739858+00:00,Nakakaubos sa limang gatas adto ngod kong kauriyan.,1,sa,ADP,ADP,0.999998183,FALSE,ADP
+60,2026-11-24T05:50:08.739858+00:00,Nakakaubos sa limang gatas adto ngod kong kauriyan.,2,limang,NUM,NUM,0.960271994,FALSE,NUM
+60,2026-11-24T05:50:08.739858+00:00,Nakakaubos sa limang gatas adto ngod kong kauriyan.,3,gatas,NOUN,NOUN,0.999913248,FALSE,NOUN
+60,2026-11-24T05:50:08.739858+00:00,Nakakaubos sa limang gatas adto ngod kong kauriyan.,4,adto,PRON,PRON,0.997484498,FALSE,PRON
+60,2026-11-24T05:50:08.739858+00:00,Nakakaubos sa limang gatas adto ngod kong kauriyan.,5,ngod,ADV,NOUN,0.764068954,FALSE,NOUN
+60,2026-11-24T05:50:08.739858+00:00,Nakakaubos sa limang gatas adto ngod kong kauriyan.,6,kong,PRON,PRON,0.996202102,FALSE,PRON
+60,2026-11-24T05:50:08.739858+00:00,Nakakaubos sa limang gatas adto ngod kong kauriyan.,7,kauriyan,NOUN,ADJ,0.986858794,FALSE,ADJ
+60,2026-11-24T05:50:08.739858+00:00,Nakakaubos sa limang gatas adto ngod kong kauriyan.,8,.,PUNCT,PUNCT,0.999996714,FALSE,PUNCT
+61,2026-11-24T05:52:49.313097+00:00,Diri ika magpadalagan sa makaskas ta madisgrasya ika.,0,Diri,PART,PART,0.999582813,FALSE,PART
+61,2026-11-24T05:52:49.313097+00:00,Diri ika magpadalagan sa makaskas ta madisgrasya ika.,1,ika,PRON,PRON,0.999930242,FALSE,PRON
+61,2026-11-24T05:52:49.313097+00:00,Diri ika magpadalagan sa makaskas ta madisgrasya ika.,2,magpadalagan,VERB,VERB,0.999999998,TRUE,VERB
+61,2026-11-24T05:52:49.313097+00:00,Diri ika magpadalagan sa makaskas ta madisgrasya ika.,3,sa,ADP,ADP,0.999983824,FALSE,ADP
+61,2026-11-24T05:52:49.313097+00:00,Diri ika magpadalagan sa makaskas ta madisgrasya ika.,4,makaskas,ADV,ADV,0.539369625,FALSE,ADV
+61,2026-11-24T05:52:49.313097+00:00,Diri ika magpadalagan sa makaskas ta madisgrasya ika.,5,ta,SCONJ,SCONJ,0.999940151,FALSE,SCONJ
+61,2026-11-24T05:52:49.313097+00:00,Diri ika magpadalagan sa makaskas ta madisgrasya ika.,6,madisgrasya,VERB,VERB,0.762785012,TRUE,VERB
+61,2026-11-24T05:52:49.313097+00:00,Diri ika magpadalagan sa makaskas ta madisgrasya ika.,7,ika,PRON,PRON,0.999876317,FALSE,PRON
+61,2026-11-24T05:52:49.313097+00:00,Diri ika magpadalagan sa makaskas ta madisgrasya ika.,8,.,PUNCT,PUNCT,0.999995847,FALSE,PUNCT
+62,2026-11-24T05:54:54.931951+00:00,setyembre 25  sabado uda man nagbago sadto nakakalay na kulor berde,0,setyembre,NOUN,PROPN,0.9213217,FALSE,PROPN
+62,2026-11-24T05:54:54.931951+00:00,setyembre 25  sabado uda man nagbago sadto nakakalay na kulor berde,1,25,NUM,NUM,0.999899018,FALSE,NUM
+62,2026-11-24T05:54:54.931951+00:00,setyembre 25  sabado uda man nagbago sadto nakakalay na kulor berde,2,sabado,ADV,PROPN,0.785806685,FALSE,PROPN
+62,2026-11-24T05:54:54.931951+00:00,setyembre 25  sabado uda man nagbago sadto nakakalay na kulor berde,3,uda,VERB,VERB,0.953427721,FALSE,VERB
+62,2026-11-24T05:54:54.931951+00:00,setyembre 25  sabado uda man nagbago sadto nakakalay na kulor berde,4,man,ADV,ADV,0.999032319,FALSE,ADV
+62,2026-11-24T05:54:54.931951+00:00,setyembre 25  sabado uda man nagbago sadto nakakalay na kulor berde,5,nagbago,VERB,VERB,0.998684924,TRUE,VERB
+62,2026-11-24T05:54:54.931951+00:00,setyembre 25  sabado uda man nagbago sadto nakakalay na kulor berde,6,sadto,PRON,ADP,0.955465954,FALSE,ADP
+62,2026-11-24T05:54:54.931951+00:00,setyembre 25  sabado uda man nagbago sadto nakakalay na kulor berde,7,nakakalay,VERB,VERB,0.981402019,FALSE,VERB
+62,2026-11-24T05:54:54.931951+00:00,setyembre 25  sabado uda man nagbago sadto nakakalay na kulor berde,8,na,PART,PART,0.993736971,FALSE,PART
+62,2026-11-24T05:54:54.931951+00:00,setyembre 25  sabado uda man nagbago sadto nakakalay na kulor berde,9,kulor,NOUN,NOUN,0.990155371,FALSE,NOUN
+62,2026-11-24T05:54:54.931951+00:00,setyembre 25  sabado uda man nagbago sadto nakakalay na kulor berde,10,berde,ADJ,ADJ,0.984593964,FALSE,ADJ
+63,2026-11-24T05:57:07.857540+00:00,nganud magiba kita sadtu klinik ni Doktor Lopez,0,nganud,ADV,ADV,0.973171452,FALSE,ADV
+63,2026-11-24T05:57:07.857540+00:00,nganud magiba kita sadtu klinik ni Doktor Lopez,1,magiba,VERB,VERB,0.703181224,TRUE,VERB
+63,2026-11-24T05:57:07.857540+00:00,nganud magiba kita sadtu klinik ni Doktor Lopez,2,kita,PRON,PRON,0.996443321,FALSE,PRON
+63,2026-11-24T05:57:07.857540+00:00,nganud magiba kita sadtu klinik ni Doktor Lopez,3,sadtu,ADP,ADP,0.966353456,FALSE,ADP
+63,2026-11-24T05:57:07.857540+00:00,nganud magiba kita sadtu klinik ni Doktor Lopez,4,klinik,NOUN,NOUN,0.999625085,TRUE,NOUN
+63,2026-11-24T05:57:07.857540+00:00,nganud magiba kita sadtu klinik ni Doktor Lopez,5,ni,ADP,ADP,0.984608433,FALSE,ADP
+63,2026-11-24T05:57:07.857540+00:00,nganud magiba kita sadtu klinik ni Doktor Lopez,6,Doktor,PROPN,PROPN,0.998955907,FALSE,NOUN
+63,2026-11-24T05:57:07.857540+00:00,nganud magiba kita sadtu klinik ni Doktor Lopez,7,Lopez,PROPN,PROPN,0.999976479,TRUE,PROPN
+64,2026-11-24T05:59:00.500625+00:00,Uno paborito mong ngayamnan Idrowing adi saka kuluran.,0,Uno,PRON,PRON,0.976175775,FALSE,PRON
+64,2026-11-24T05:59:00.500625+00:00,Uno paborito mong ngayamnan Idrowing adi saka kuluran.,1,paborito,ADJ,ADJ,0.731472089,FALSE,ADJ
+64,2026-11-24T05:59:00.500625+00:00,Uno paborito mong ngayamnan Idrowing adi saka kuluran.,2,mong,PRON,PRON,0.995913935,FALSE,PRON
+64,2026-11-24T05:59:00.500625+00:00,Uno paborito mong ngayamnan Idrowing adi saka kuluran.,3,ngayamnan,NOUN,NOUN,0.963917881,FALSE,NOUN
+64,2026-11-24T05:59:00.500625+00:00,Uno paborito mong ngayamnan Idrowing adi saka kuluran.,4,Idrowing,VERB,VERB,0.993777567,FALSE,VERB
+64,2026-11-24T05:59:00.500625+00:00,Uno paborito mong ngayamnan Idrowing adi saka kuluran.,5,adi,PRON,PRON,0.999970955,FALSE,PRON
+64,2026-11-24T05:59:00.500625+00:00,Uno paborito mong ngayamnan Idrowing adi saka kuluran.,6,saka,CCONJ,CCONJ,0.999964727,FALSE,CCONJ
+64,2026-11-24T05:59:00.500625+00:00,Uno paborito mong ngayamnan Idrowing adi saka kuluran.,7,kuluran,NOUN,VERB,0.79439687,FALSE,VERB
+64,2026-11-24T05:59:00.500625+00:00,Uno paborito mong ngayamnan Idrowing adi saka kuluran.,8,.,PUNCT,PUNCT,0.999991141,FALSE,PUNCT
+65,2026-11-24T06:00:26.064129+00:00,nagluwas sadto su sadit na ulod,0,nagluwas,VERB,VERB,0.999973442,FALSE,VERB
+65,2026-11-24T06:00:26.064129+00:00,nagluwas sadto su sadit na ulod,1,sadto,ADP,ADV,0.877082269,FALSE,ADV
+65,2026-11-24T06:00:26.064129+00:00,nagluwas sadto su sadit na ulod,2,su,DET,DET,0.988853371,FALSE,DET
+65,2026-11-24T06:00:26.064129+00:00,nagluwas sadto su sadit na ulod,3,sadit,ADJ,ADJ,0.991644792,FALSE,ADJ
+65,2026-11-24T06:00:26.064129+00:00,nagluwas sadto su sadit na ulod,4,na,VERB,PART,0.993342012,TRUE,PART
+65,2026-11-24T06:00:26.064129+00:00,nagluwas sadto su sadit na ulod,5,ulod,VERB,NOUN,0.993342012,TRUE,NOUN
+66,2026-11-24T06:02:34.534072+00:00,"Sadtu kita mangayamun na darwa, sabi ni Kalbo.",0,Sadtu,ADV,ADV,0.508375521,FALSE,ADV
+66,2026-11-24T06:02:34.534072+00:00,"Sadtu kita mangayamun na darwa, sabi ni Kalbo.",1,kita,PRON,PRON,0.977891083,FALSE,PRON
+66,2026-11-24T06:02:34.534072+00:00,"Sadtu kita mangayamun na darwa, sabi ni Kalbo.",2,mangayamun,VERB,VERB,0.990773613,TRUE,VERB
+66,2026-11-24T06:02:34.534072+00:00,"Sadtu kita mangayamun na darwa, sabi ni Kalbo.",3,na,PART,PART,0.865540717,FALSE,PART
+66,2026-11-24T06:02:34.534072+00:00,"Sadtu kita mangayamun na darwa, sabi ni Kalbo.",4,darwa,NUM,NUM,0.999725992,FALSE,NUM
+66,2026-11-24T06:02:34.534072+00:00,"Sadtu kita mangayamun na darwa, sabi ni Kalbo.",5,",",PUNCT,PUNCT,0.999983374,FALSE,PUNCT
+66,2026-11-24T06:02:34.534072+00:00,"Sadtu kita mangayamun na darwa, sabi ni Kalbo.",6,sabi,VERB,VERB,0.999333748,FALSE,VERB
+66,2026-11-24T06:02:34.534072+00:00,"Sadtu kita mangayamun na darwa, sabi ni Kalbo.",7,ni,ADP,ADP,0.977419385,FALSE,ADP
+66,2026-11-24T06:02:34.534072+00:00,"Sadtu kita mangayamun na darwa, sabi ni Kalbo.",8,Kalbo,PROPN,PROPN,0.999762071,FALSE,PROPN
+66,2026-11-24T06:02:34.534072+00:00,"Sadtu kita mangayamun na darwa, sabi ni Kalbo.",9,.,PUNCT,PUNCT,0.999992751,FALSE,PUNCT
+67,2026-11-24T06:04:29.929716+00:00,Diri naibutang su nauudang bantas anggan dakulong letra saka diri nagindent. .,0,Diri,PART,PART,0.998964731,FALSE,PART
+67,2026-11-24T06:04:29.929716+00:00,Diri naibutang su nauudang bantas anggan dakulong letra saka diri nagindent. .,1,naibutang,VERB,VERB,0.997042969,TRUE,VERB
+67,2026-11-24T06:04:29.929716+00:00,Diri naibutang su nauudang bantas anggan dakulong letra saka diri nagindent. .,2,su,DET,DET,0.999986645,FALSE,DET
+67,2026-11-24T06:04:29.929716+00:00,Diri naibutang su nauudang bantas anggan dakulong letra saka diri nagindent. .,3,nauudang,VERB,VERB,0.607858947,FALSE,VERB
+67,2026-11-24T06:04:29.929716+00:00,Diri naibutang su nauudang bantas anggan dakulong letra saka diri nagindent. .,4,bantas,NOUN,NOUN,0.998651593,FALSE,NOUN
+67,2026-11-24T06:04:29.929716+00:00,Diri naibutang su nauudang bantas anggan dakulong letra saka diri nagindent. .,5,anggan,ADP,CCONJ,0.643584996,FALSE,CCONJ
+67,2026-11-24T06:04:29.929716+00:00,Diri naibutang su nauudang bantas anggan dakulong letra saka diri nagindent. .,6,dakulong,ADJ,ADJ,0.993093764,FALSE,ADJ
+67,2026-11-24T06:04:29.929716+00:00,Diri naibutang su nauudang bantas anggan dakulong letra saka diri nagindent. .,7,letra,NOUN,NOUN,0.99998362,FALSE,NOUN
+67,2026-11-24T06:04:29.929716+00:00,Diri naibutang su nauudang bantas anggan dakulong letra saka diri nagindent. .,8,saka,CCONJ,CCONJ,0.999994312,FALSE,CCONJ
+67,2026-11-24T06:04:29.929716+00:00,Diri naibutang su nauudang bantas anggan dakulong letra saka diri nagindent. .,9,diri,PART,PART,0.66594843,FALSE,PART
+67,2026-11-24T06:04:29.929716+00:00,Diri naibutang su nauudang bantas anggan dakulong letra saka diri nagindent. .,10,nagindent,VERB,VERB,0.999986564,TRUE,VERB
+67,2026-11-24T06:04:29.929716+00:00,Diri naibutang su nauudang bantas anggan dakulong letra saka diri nagindent. .,11,.,PUNCT,PUNCT,0.999981621,FALSE,PUNCT
+67,2026-11-24T06:04:29.929716+00:00,Diri naibutang su nauudang bantas anggan dakulong letra saka diri nagindent. .,12,.,PUNCT,PUNCT,0.999976875,FALSE,PUNCT
+68,2026-11-24T06:06:13.833837+00:00,Unung ayup su nasambit sa isturya,0,Unung,PRON,PRON,0.977367626,FALSE,PRON
+68,2026-11-24T06:06:13.833837+00:00,Unung ayup su nasambit sa isturya,1,ayup,NOUN,NOUN,0.999641104,FALSE,NOUN
+68,2026-11-24T06:06:13.833837+00:00,Unung ayup su nasambit sa isturya,2,su,DET,DET,0.999944345,FALSE,DET
+68,2026-11-24T06:06:13.833837+00:00,Unung ayup su nasambit sa isturya,3,nasambit,VERB,VERB,0.618971678,TRUE,VERB
+68,2026-11-24T06:06:13.833837+00:00,Unung ayup su nasambit sa isturya,4,sa,ADP,ADP,0.99995302,FALSE,ADP
+68,2026-11-24T06:06:13.833837+00:00,Unung ayup su nasambit sa isturya,5,isturya,NOUN,NOUN,0.999992286,FALSE,NOUN
+69,2026-11-24T06:07:30.101193+00:00,Uno su ipigselebrar ku eskwelahan,0,Uno,PRON,PRON,0.992241327,FALSE,PRON
+69,2026-11-24T06:07:30.101193+00:00,Uno su ipigselebrar ku eskwelahan,1,su,DET,DET,0.999163918,FALSE,DET
+69,2026-11-24T06:07:30.101193+00:00,Uno su ipigselebrar ku eskwelahan,2,ipigselebrar,NOUN,VERB,0.691691506,TRUE,VERB
+69,2026-11-24T06:07:30.101193+00:00,Uno su ipigselebrar ku eskwelahan,3,ku,ADP,ADP,0.992036628,FALSE,ADP
+69,2026-11-24T06:07:30.101193+00:00,Uno su ipigselebrar ku eskwelahan,4,eskwelahan,NOUN,NOUN,0.999895881,TRUE,NOUN
+70,2026-11-24T06:09:06.136714+00:00,Tauno ta amo adto su pinaguusipan nira,0,Tauno,ADV,ADV,0.999270382,FALSE,ADV
+70,2026-11-24T06:09:06.136714+00:00,Tauno ta amo adto su pinaguusipan nira,1,ta,SCONJ,SCONJ,0.994723772,FALSE,SCONJ
+70,2026-11-24T06:09:06.136714+00:00,Tauno ta amo adto su pinaguusipan nira,2,amo,ADV,PRON,0.703264329,FALSE,PRON
+70,2026-11-24T06:09:06.136714+00:00,Tauno ta amo adto su pinaguusipan nira,3,adto,PRON,PRON,0.999750532,FALSE,PRON
+70,2026-11-24T06:09:06.136714+00:00,Tauno ta amo adto su pinaguusipan nira,4,su,DET,DET,0.999305318,FALSE,DET
+70,2026-11-24T06:09:06.136714+00:00,Tauno ta amo adto su pinaguusipan nira,5,pinaguusipan,NOUN,NOUN,0.97808984,TRUE,VERB
+70,2026-11-24T06:09:06.136714+00:00,Tauno ta amo adto su pinaguusipan nira,6,nira,PRON,PRON,0.999967187,FALSE,PRON
+71,2026-11-24T06:14:20.484285+00:00,uno gigibuwon ta na nguwan?,0,uno,PRON,PRON,0.995209737,FALSE,PRON
+71,2026-11-24T06:14:20.484285+00:00,uno gigibuwon ta na nguwan?,1,gigibuwon,VERB,VERB,0.989921513,FALSE,VERB
+71,2026-11-24T06:14:20.484285+00:00,uno gigibuwon ta na nguwan?,2,ta,SCONJ,PRON,0.934862874,FALSE,PRON
+71,2026-11-24T06:14:20.484285+00:00,uno gigibuwon ta na nguwan?,3,na,PART,PART,0.868127308,FALSE,ADV
+71,2026-11-24T06:14:20.484285+00:00,uno gigibuwon ta na nguwan?,4,nguwan,ADV,ADV,0.99940639,FALSE,ADV
+71,2026-11-24T06:14:20.484285+00:00,uno gigibuwon ta na nguwan?,5,?,PUNCT,PUNCT,0.999883045,FALSE,PUNCT
+72,2026-11-24T06:16:35.964781+00:00,Uda isinurat Depende sa paagi ka pagsurat ka igin.,0,Uda,VERB,VERB,0.998132626,FALSE,VERB
+72,2026-11-24T06:16:35.964781+00:00,Uda isinurat Depende sa paagi ka pagsurat ka igin.,1,isinurat,NOUN,VERB,0.688917176,FALSE,VERB
+72,2026-11-24T06:16:35.964781+00:00,Uda isinurat Depende sa paagi ka pagsurat ka igin.,2,Depende,PROPN,ADP,0.681236007,FALSE,VERB
+72,2026-11-24T06:16:35.964781+00:00,Uda isinurat Depende sa paagi ka pagsurat ka igin.,3,sa,ADP,ADP,0.999998015,FALSE,ADP
+72,2026-11-24T06:16:35.964781+00:00,Uda isinurat Depende sa paagi ka pagsurat ka igin.,4,paagi,NOUN,NOUN,0.998959401,FALSE,NOUN
+72,2026-11-24T06:16:35.964781+00:00,Uda isinurat Depende sa paagi ka pagsurat ka igin.,5,ka,ADP,ADP,0.999927303,FALSE,ADP
+72,2026-11-24T06:16:35.964781+00:00,Uda isinurat Depende sa paagi ka pagsurat ka igin.,6,pagsurat,NOUN,NOUN,0.999888304,FALSE,NOUN
+72,2026-11-24T06:16:35.964781+00:00,Uda isinurat Depende sa paagi ka pagsurat ka igin.,7,ka,ADP,ADP,0.999490178,FALSE,ADP
+72,2026-11-24T06:16:35.964781+00:00,Uda isinurat Depende sa paagi ka pagsurat ka igin.,8,igin,NOUN,NOUN,0.999973538,FALSE,NOUN
+72,2026-11-24T06:16:35.964781+00:00,Uda isinurat Depende sa paagi ka pagsurat ka igin.,9,.,PUNCT,PUNCT,0.999981889,FALSE,PUNCT
+73,2026-11-24T06:18:10.313630+00:00,Saring lugar sira nagiyan saka unu ginibu nira .,0,Saring,ADJ,ADJ,0.640664361,FALSE,ADV
+73,2026-11-24T06:18:10.313630+00:00,Saring lugar sira nagiyan saka unu ginibu nira .,1,lugar,NOUN,NOUN,0.999982072,FALSE,NOUN
+73,2026-11-24T06:18:10.313630+00:00,Saring lugar sira nagiyan saka unu ginibu nira .,2,sira,PRON,PRON,0.987955328,FALSE,PRON
+73,2026-11-24T06:18:10.313630+00:00,Saring lugar sira nagiyan saka unu ginibu nira .,3,nagiyan,VERB,VERB,0.97817984,FALSE,VERB
+73,2026-11-24T06:18:10.313630+00:00,Saring lugar sira nagiyan saka unu ginibu nira .,4,saka,CCONJ,CCONJ,0.999351399,FALSE,CCONJ
+73,2026-11-24T06:18:10.313630+00:00,Saring lugar sira nagiyan saka unu ginibu nira .,5,unu,PRON,PRON,0.983271049,FALSE,PRON
+73,2026-11-24T06:18:10.313630+00:00,Saring lugar sira nagiyan saka unu ginibu nira .,6,ginibu,VERB,VERB,0.992782107,FALSE,VERB
+73,2026-11-24T06:18:10.313630+00:00,Saring lugar sira nagiyan saka unu ginibu nira .,7,nira,PRON,PRON,0.999994675,FALSE,PRON
+73,2026-11-24T06:18:10.313630+00:00,Saring lugar sira nagiyan saka unu ginibu nira .,8,.,PUNCT,PUNCT,0.999976484,FALSE,PUNCT
+74,2026-11-24T06:18:12.227251+00:00,Saring lugar sira nagiyan saka unu ginibu nira .,0,Saring,ADJ,ADV,0.640664361,FALSE,ADV
+74,2026-11-24T06:18:12.227251+00:00,Saring lugar sira nagiyan saka unu ginibu nira .,1,lugar,NOUN,NOUN,0.999982072,FALSE,NOUN
+74,2026-11-24T06:18:12.227251+00:00,Saring lugar sira nagiyan saka unu ginibu nira .,2,sira,PRON,PRON,0.987955328,FALSE,PRON
+74,2026-11-24T06:18:12.227251+00:00,Saring lugar sira nagiyan saka unu ginibu nira .,3,nagiyan,VERB,VERB,0.97817984,FALSE,VERB
+74,2026-11-24T06:18:12.227251+00:00,Saring lugar sira nagiyan saka unu ginibu nira .,4,saka,CCONJ,CCONJ,0.999351399,FALSE,CCONJ
+74,2026-11-24T06:18:12.227251+00:00,Saring lugar sira nagiyan saka unu ginibu nira .,5,unu,PRON,PRON,0.983271049,FALSE,PRON
+74,2026-11-24T06:18:12.227251+00:00,Saring lugar sira nagiyan saka unu ginibu nira .,6,ginibu,VERB,VERB,0.992782107,FALSE,VERB
+74,2026-11-24T06:18:12.227251+00:00,Saring lugar sira nagiyan saka unu ginibu nira .,7,nira,PRON,PRON,0.999994675,FALSE,PRON
+74,2026-11-24T06:18:12.227251+00:00,Saring lugar sira nagiyan saka unu ginibu nira .,8,.,PUNCT,PUNCT,0.999976484,FALSE,PUNCT
+75,2026-11-24T06:19:44.734431+00:00,sira Lester saka Lito udma sadtu dagat.,0,sira,PRON,DET,0.904409411,FALSE,DET
+75,2026-11-24T06:19:44.734431+00:00,sira Lester saka Lito udma sadtu dagat.,1,Lester,NOUN,PROPN,0.931634325,TRUE,PROPN
+75,2026-11-24T06:19:44.734431+00:00,sira Lester saka Lito udma sadtu dagat.,2,saka,CCONJ,CCONJ,0.997178823,FALSE,CCONJ
+75,2026-11-24T06:19:44.734431+00:00,sira Lester saka Lito udma sadtu dagat.,3,Lito,PROPN,PROPN,0.997701843,FALSE,PROPN
+75,2026-11-24T06:19:44.734431+00:00,sira Lester saka Lito udma sadtu dagat.,4,udma,ADV,ADV,0.977353918,FALSE,ADV
+75,2026-11-24T06:19:44.734431+00:00,sira Lester saka Lito udma sadtu dagat.,5,sadtu,ADP,ADP,0.998293388,FALSE,ADP
+75,2026-11-24T06:19:44.734431+00:00,sira Lester saka Lito udma sadtu dagat.,6,dagat,NOUN,NOUN,0.99988568,FALSE,NOUN
+75,2026-11-24T06:19:44.734431+00:00,sira Lester saka Lito udma sadtu dagat.,7,.,PUNCT,PUNCT,0.999994381,FALSE,PUNCT
+76,2026-11-24T06:21:32.320842+00:00,pati sadto bulsa ku bado kadi.,0,pati,CCONJ,ADV,0.766882762,FALSE,ADV
+76,2026-11-24T06:21:32.320842+00:00,pati sadto bulsa ku bado kadi.,1,sadto,ADP,ADP,0.999932406,FALSE,ADP
+76,2026-11-24T06:21:32.320842+00:00,pati sadto bulsa ku bado kadi.,2,bulsa,NOUN,NOUN,0.999984489,FALSE,NOUN
+76,2026-11-24T06:21:32.320842+00:00,pati sadto bulsa ku bado kadi.,3,ku,ADP,ADP,0.999697318,FALSE,ADP
+76,2026-11-24T06:21:32.320842+00:00,pati sadto bulsa ku bado kadi.,4,bado,NOUN,NOUN,0.999678072,FALSE,NOUN
+76,2026-11-24T06:21:32.320842+00:00,pati sadto bulsa ku bado kadi.,5,kadi,PRON,PRON,0.998574561,FALSE,PRON
+76,2026-11-24T06:21:32.320842+00:00,pati sadto bulsa ku bado kadi.,6,.,PUNCT,PUNCT,0.999990708,FALSE,PUNCT
+77,2026-11-24T06:23:43.412460+00:00,Libut nira nguwan su ngamin na tindan nganing makaanap sa magayun saka baratung bisekleta.,0,Libut,NOUN,VERB,0.603541021,TRUE,VERB
+77,2026-11-24T06:23:43.412460+00:00,Libut nira nguwan su ngamin na tindan nganing makaanap sa magayun saka baratung bisekleta.,1,nira,PRON,PRON,0.999723748,FALSE,PRON
+77,2026-11-24T06:23:43.412460+00:00,Libut nira nguwan su ngamin na tindan nganing makaanap sa magayun saka baratung bisekleta.,2,nguwan,ADV,ADV,0.995654235,FALSE,ADV
+77,2026-11-24T06:23:43.412460+00:00,Libut nira nguwan su ngamin na tindan nganing makaanap sa magayun saka baratung bisekleta.,3,su,DET,DET,0.996977033,FALSE,DET
+77,2026-11-24T06:23:43.412460+00:00,Libut nira nguwan su ngamin na tindan nganing makaanap sa magayun saka baratung bisekleta.,4,ngamin,PRON,PRON,0.991211957,FALSE,PRON
+77,2026-11-24T06:23:43.412460+00:00,Libut nira nguwan su ngamin na tindan nganing makaanap sa magayun saka baratung bisekleta.,5,na,PART,PART,0.999993259,FALSE,PART
+77,2026-11-24T06:23:43.412460+00:00,Libut nira nguwan su ngamin na tindan nganing makaanap sa magayun saka baratung bisekleta.,6,tindan,NOUN,NOUN,0.990630899,FALSE,NOUN
+77,2026-11-24T06:23:43.412460+00:00,Libut nira nguwan su ngamin na tindan nganing makaanap sa magayun saka baratung bisekleta.,7,nganing,SCONJ,SCONJ,0.992748666,FALSE,SCONJ
+77,2026-11-24T06:23:43.412460+00:00,Libut nira nguwan su ngamin na tindan nganing makaanap sa magayun saka baratung bisekleta.,8,makaanap,VERB,VERB,0.999994735,TRUE,VERB
+77,2026-11-24T06:23:43.412460+00:00,Libut nira nguwan su ngamin na tindan nganing makaanap sa magayun saka baratung bisekleta.,9,sa,ADP,ADP,0.999905858,FALSE,ADP
+77,2026-11-24T06:23:43.412460+00:00,Libut nira nguwan su ngamin na tindan nganing makaanap sa magayun saka baratung bisekleta.,10,magayun,ADJ,ADJ,0.988461176,FALSE,ADJ
+77,2026-11-24T06:23:43.412460+00:00,Libut nira nguwan su ngamin na tindan nganing makaanap sa magayun saka baratung bisekleta.,11,saka,CCONJ,CCONJ,0.999760939,FALSE,CCONJ
+77,2026-11-24T06:23:43.412460+00:00,Libut nira nguwan su ngamin na tindan nganing makaanap sa magayun saka baratung bisekleta.,12,baratung,NOUN,ADJ,0.497836926,TRUE,ADJ
+77,2026-11-24T06:23:43.412460+00:00,Libut nira nguwan su ngamin na tindan nganing makaanap sa magayun saka baratung bisekleta.,13,bisekleta,NOUN,NOUN,0.999427454,TRUE,NOUN
+77,2026-11-24T06:23:43.412460+00:00,Libut nira nguwan su ngamin na tindan nganing makaanap sa magayun saka baratung bisekleta.,14,.,PUNCT,PUNCT,0.999994719,FALSE,PUNCT
+78,2026-11-24T06:26:10.330859+00:00,Siisay su nagbangun tulus pagkarungug ku tunug ku orasan?,0,Siisay,PRON,PRON,0.998505368,FALSE,PRON
+78,2026-11-24T06:26:10.330859+00:00,Siisay su nagbangun tulus pagkarungug ku tunug ku orasan?,1,su,DET,DET,0.999944168,FALSE,DET
+78,2026-11-24T06:26:10.330859+00:00,Siisay su nagbangun tulus pagkarungug ku tunug ku orasan?,2,nagbangun,VERB,VERB,0.999960208,TRUE,VERB
+78,2026-11-24T06:26:10.330859+00:00,Siisay su nagbangun tulus pagkarungug ku tunug ku orasan?,3,tulus,ADV,ADV,0.472040487,FALSE,ADV
+78,2026-11-24T06:26:10.330859+00:00,Siisay su nagbangun tulus pagkarungug ku tunug ku orasan?,4,pagkarungug,NOUN,NOUN,0.951793734,TRUE,NOUN
+78,2026-11-24T06:26:10.330859+00:00,Siisay su nagbangun tulus pagkarungug ku tunug ku orasan?,5,ku,ADP,ADP,0.999956352,FALSE,ADP
+78,2026-11-24T06:26:10.330859+00:00,Siisay su nagbangun tulus pagkarungug ku tunug ku orasan?,6,tunug,NOUN,NOUN,0.996297123,TRUE,NOUN
+78,2026-11-24T06:26:10.330859+00:00,Siisay su nagbangun tulus pagkarungug ku tunug ku orasan?,7,ku,ADP,ADP,0.994876936,FALSE,ADP
+78,2026-11-24T06:26:10.330859+00:00,Siisay su nagbangun tulus pagkarungug ku tunug ku orasan?,8,orasan,NOUN,NOUN,0.999735586,FALSE,NOUN
+78,2026-11-24T06:26:10.330859+00:00,Siisay su nagbangun tulus pagkarungug ku tunug ku orasan?,9,?,PUNCT,PUNCT,0.999899671,FALSE,PUNCT
+79,2026-11-24T06:28:03.931477+00:00,pagmata nira kinaramragan uda na iya,0,pagmata,NOUN,NOUN,0.99130723,FALSE,NOUN
+79,2026-11-24T06:28:03.931477+00:00,pagmata nira kinaramragan uda na iya,1,nira,PRON,PRON,0.827707768,FALSE,PRON
+79,2026-11-24T06:28:03.931477+00:00,pagmata nira kinaramragan uda na iya,2,kinaramragan,VERB,NOUN,0.84942585,FALSE,NOUN
+79,2026-11-24T06:28:03.931477+00:00,pagmata nira kinaramragan uda na iya,3,uda,VERB,VERB,0.832143482,FALSE,VERB
+79,2026-11-24T06:28:03.931477+00:00,pagmata nira kinaramragan uda na iya,4,na,ADV,ADV,0.999741533,FALSE,ADV
+79,2026-11-24T06:28:03.931477+00:00,pagmata nira kinaramragan uda na iya,5,iya,PRON,PRON,0.999017894,FALSE,PRON
+80,2026-11-24T06:29:45.957787+00:00,Tinabangan iya ku gurang na makapauli sadto baloy nira.,0,Tinabangan,VERB,VERB,0.999997716,FALSE,VERB
+80,2026-11-24T06:29:45.957787+00:00,Tinabangan iya ku gurang na makapauli sadto baloy nira.,1,iya,PRON,PRON,0.999894725,FALSE,PRON
+80,2026-11-24T06:29:45.957787+00:00,Tinabangan iya ku gurang na makapauli sadto baloy nira.,2,ku,ADP,ADP,0.985793806,FALSE,ADP
+80,2026-11-24T06:29:45.957787+00:00,Tinabangan iya ku gurang na makapauli sadto baloy nira.,3,gurang,ADJ,NOUN,0.592216143,FALSE,NOUN
+80,2026-11-24T06:29:45.957787+00:00,Tinabangan iya ku gurang na makapauli sadto baloy nira.,4,na,ADV,PART,0.996559056,FALSE,PART
+80,2026-11-24T06:29:45.957787+00:00,Tinabangan iya ku gurang na makapauli sadto baloy nira.,5,makapauli,VERB,VERB,0.999935282,TRUE,VERB
+80,2026-11-24T06:29:45.957787+00:00,Tinabangan iya ku gurang na makapauli sadto baloy nira.,6,sadto,ADP,ADP,0.999846866,FALSE,ADP
+80,2026-11-24T06:29:45.957787+00:00,Tinabangan iya ku gurang na makapauli sadto baloy nira.,7,baloy,NOUN,NOUN,0.999989963,FALSE,NOUN
+80,2026-11-24T06:29:45.957787+00:00,Tinabangan iya ku gurang na makapauli sadto baloy nira.,8,nira,PRON,PRON,0.999710482,FALSE,PRON
+80,2026-11-24T06:29:45.957787+00:00,Tinabangan iya ku gurang na makapauli sadto baloy nira.,9,.,PUNCT,PUNCT,0.999989378,FALSE,PUNCT
+81,2026-11-24T06:31:10.277561+00:00,Siisay su nasabat nirang magama sadtu Ayagan Street,0,Siisay,PRON,PRON,0.998977977,FALSE,PRON
+81,2026-11-24T06:31:10.277561+00:00,Siisay su nasabat nirang magama sadtu Ayagan Street,1,su,DET,DET,0.999919341,FALSE,DET
+81,2026-11-24T06:31:10.277561+00:00,Siisay su nasabat nirang magama sadtu Ayagan Street,2,nasabat,VERB,VERB,0.988752706,FALSE,VERB
+81,2026-11-24T06:31:10.277561+00:00,Siisay su nasabat nirang magama sadtu Ayagan Street,3,nirang,PRON,PRON,0.99987811,FALSE,PRON
+81,2026-11-24T06:31:10.277561+00:00,Siisay su nasabat nirang magama sadtu Ayagan Street,4,magama,VERB,NOUN,0.888906684,TRUE,NOUN
+81,2026-11-24T06:31:10.277561+00:00,Siisay su nasabat nirang magama sadtu Ayagan Street,5,sadtu,ADP,ADP,0.999899753,FALSE,ADP
+81,2026-11-24T06:31:10.277561+00:00,Siisay su nasabat nirang magama sadtu Ayagan Street,6,Ayagan,PROPN,PROPN,0.912020091,TRUE,PROPN
+81,2026-11-24T06:31:10.277561+00:00,Siisay su nasabat nirang magama sadtu Ayagan Street,7,Street,PROPN,PROPN,0.994329875,TRUE,PROPN
+82,2026-11-24T06:32:37.583749+00:00,"Mayna kamo ta magmirindal na kita, aluk ni Mama Mila.",0,Mayna,VERB,INTJ,0.911740333,FALSE,INTJ
+82,2026-11-24T06:32:37.583749+00:00,"Mayna kamo ta magmirindal na kita, aluk ni Mama Mila.",1,kamo,PRON,PRON,0.999968542,FALSE,PRON
+82,2026-11-24T06:32:37.583749+00:00,"Mayna kamo ta magmirindal na kita, aluk ni Mama Mila.",2,ta,SCONJ,SCONJ,0.980557524,FALSE,SCONJ
+82,2026-11-24T06:32:37.583749+00:00,"Mayna kamo ta magmirindal na kita, aluk ni Mama Mila.",3,magmirindal,VERB,VERB,0.768949678,TRUE,VERB
+82,2026-11-24T06:32:37.583749+00:00,"Mayna kamo ta magmirindal na kita, aluk ni Mama Mila.",4,na,ADV,ADV,0.982785728,FALSE,ADV
+82,2026-11-24T06:32:37.583749+00:00,"Mayna kamo ta magmirindal na kita, aluk ni Mama Mila.",5,kita,PRON,PRON,0.999872693,FALSE,PRON
+82,2026-11-24T06:32:37.583749+00:00,"Mayna kamo ta magmirindal na kita, aluk ni Mama Mila.",6,",",PUNCT,PUNCT,0.999981685,FALSE,PUNCT
+82,2026-11-24T06:32:37.583749+00:00,"Mayna kamo ta magmirindal na kita, aluk ni Mama Mila.",7,aluk,NOUN,NOUN,0.98262603,TRUE,NOUN
+82,2026-11-24T06:32:37.583749+00:00,"Mayna kamo ta magmirindal na kita, aluk ni Mama Mila.",8,ni,ADP,ADP,0.998032204,FALSE,ADP
+82,2026-11-24T06:32:37.583749+00:00,"Mayna kamo ta magmirindal na kita, aluk ni Mama Mila.",9,Mama,PROPN,NOUN,0.943496055,FALSE,NOUN
+82,2026-11-24T06:32:37.583749+00:00,"Mayna kamo ta magmirindal na kita, aluk ni Mama Mila.",10,Mila,PROPN,PROPN,0.999943126,FALSE,PROPN
+82,2026-11-24T06:32:37.583749+00:00,"Mayna kamo ta magmirindal na kita, aluk ni Mama Mila.",11,.,PUNCT,PUNCT,0.999991415,FALSE,PUNCT
+83,2026-11-24T06:34:28.313604+00:00,drowing adto ku pamilya nira saka baloy nira,0,drowing,VERB,NOUN,0.772181468,FALSE,NOUN
+83,2026-11-24T06:34:28.313604+00:00,drowing adto ku pamilya nira saka baloy nira,1,adto,PRON,PRON,0.906719402,FALSE,PRON
+83,2026-11-24T06:34:28.313604+00:00,drowing adto ku pamilya nira saka baloy nira,2,ku,ADP,ADP,0.99878983,FALSE,ADP
+83,2026-11-24T06:34:28.313604+00:00,drowing adto ku pamilya nira saka baloy nira,3,pamilya,NOUN,NOUN,0.999996122,FALSE,NOUN
+83,2026-11-24T06:34:28.313604+00:00,drowing adto ku pamilya nira saka baloy nira,4,nira,PRON,PRON,0.99988357,FALSE,PRON
+83,2026-11-24T06:34:28.313604+00:00,drowing adto ku pamilya nira saka baloy nira,5,saka,CCONJ,CCONJ,0.999602559,FALSE,CCONJ
+83,2026-11-24T06:34:28.313604+00:00,drowing adto ku pamilya nira saka baloy nira,6,baloy,NOUN,NOUN,0.999801793,FALSE,NOUN
+83,2026-11-24T06:34:28.313604+00:00,drowing adto ku pamilya nira saka baloy nira,7,nira,PRON,PRON,0.999923742,FALSE,PRON
+84,2026-11-24T06:35:31.794283+00:00,Saring lugar sira nagiyan saka uno ginibo nira Nabua East .,0,Saring,ADJ,ADV,0.640664358,FALSE,ADV
+84,2026-11-24T06:35:31.794283+00:00,Saring lugar sira nagiyan saka uno ginibo nira Nabua East .,1,lugar,NOUN,NOUN,0.999982066,FALSE,NOUN
+84,2026-11-24T06:35:31.794283+00:00,Saring lugar sira nagiyan saka uno ginibo nira Nabua East .,2,sira,PRON,PRON,0.989510743,FALSE,PRON
+84,2026-11-24T06:35:31.794283+00:00,Saring lugar sira nagiyan saka uno ginibo nira Nabua East .,3,nagiyan,VERB,VERB,0.990111175,FALSE,VERB
+84,2026-11-24T06:35:31.794283+00:00,Saring lugar sira nagiyan saka uno ginibo nira Nabua East .,4,saka,CCONJ,CCONJ,0.998958242,FALSE,CCONJ
+84,2026-11-24T06:35:31.794283+00:00,Saring lugar sira nagiyan saka uno ginibo nira Nabua East .,5,uno,PRON,PRON,0.983947342,FALSE,PRON
+84,2026-11-24T06:35:31.794283+00:00,Saring lugar sira nagiyan saka uno ginibo nira Nabua East .,6,ginibo,VERB,VERB,0.989074688,FALSE,VERB
+84,2026-11-24T06:35:31.794283+00:00,Saring lugar sira nagiyan saka uno ginibo nira Nabua East .,7,nira,PRON,PRON,0.993711008,FALSE,PRON
+84,2026-11-24T06:35:31.794283+00:00,Saring lugar sira nagiyan saka uno ginibo nira Nabua East .,8,Nabua,PROPN,PROPN,0.999890669,FALSE,PROPN
+84,2026-11-24T06:35:31.794283+00:00,Saring lugar sira nagiyan saka uno ginibo nira Nabua East .,9,East,PROPN,PROPN,0.999976992,FALSE,PROPN
+84,2026-11-24T06:35:31.794283+00:00,Saring lugar sira nagiyan saka uno ginibo nira Nabua East .,10,.,PUNCT,PUNCT,0.999992371,FALSE,PUNCT
+85,2026-11-24T06:36:56.804365+00:00,"uda libre sadi, ngamin agko bayad",0,uda,VERB,VERB,0.9999098,FALSE,VERB
+85,2026-11-24T06:36:56.804365+00:00,"uda libre sadi, ngamin agko bayad",1,libre,NOUN,ADJ,0.995742744,TRUE,ADJ
+85,2026-11-24T06:36:56.804365+00:00,"uda libre sadi, ngamin agko bayad",2,sadi,ADV,ADV,0.58658007,FALSE,ADV
+85,2026-11-24T06:36:56.804365+00:00,"uda libre sadi, ngamin agko bayad",3,",",PUNCT,PUNCT,0.999945786,FALSE,PUNCT
+85,2026-11-24T06:36:56.804365+00:00,"uda libre sadi, ngamin agko bayad",4,ngamin,PRON,PRON,0.992261956,FALSE,PRON
+85,2026-11-24T06:36:56.804365+00:00,"uda libre sadi, ngamin agko bayad",5,agko,VERB,VERB,0.999129013,FALSE,VERB
+85,2026-11-24T06:36:56.804365+00:00,"uda libre sadi, ngamin agko bayad",6,bayad,NOUN,NOUN,0.987754021,FALSE,NOUN
+86,2026-11-24T06:49:18.752470+00:00,Handa na ika ka bagong leksyon ta nguwan na alduw,0,Handa,ADJ,ADJ,0.959615806,FALSE,ADJ
+86,2026-11-24T06:49:18.752470+00:00,Handa na ika ka bagong leksyon ta nguwan na alduw,1,na,ADV,ADV,0.815669185,FALSE,ADV
+86,2026-11-24T06:49:18.752470+00:00,Handa na ika ka bagong leksyon ta nguwan na alduw,2,ika,PRON,PRON,0.999292771,FALSE,PRON
+86,2026-11-24T06:49:18.752470+00:00,Handa na ika ka bagong leksyon ta nguwan na alduw,3,ka,ADP,ADP,0.999708736,FALSE,ADP
+86,2026-11-24T06:49:18.752470+00:00,Handa na ika ka bagong leksyon ta nguwan na alduw,4,bagong,ADJ,ADJ,0.999768265,FALSE,ADJ
+86,2026-11-24T06:49:18.752470+00:00,Handa na ika ka bagong leksyon ta nguwan na alduw,5,leksyon,NOUN,NOUN,0.999960735,FALSE,NOUN
+86,2026-11-24T06:49:18.752470+00:00,Handa na ika ka bagong leksyon ta nguwan na alduw,6,ta,PRON,PRON,0.990272386,FALSE,PRON
+86,2026-11-24T06:49:18.752470+00:00,Handa na ika ka bagong leksyon ta nguwan na alduw,7,nguwan,ADV,ADV,0.999566639,FALSE,ADV
+86,2026-11-24T06:49:18.752470+00:00,Handa na ika ka bagong leksyon ta nguwan na alduw,8,na,PART,PART,0.999755477,FALSE,PART
+86,2026-11-24T06:49:18.752470+00:00,Handa na ika ka bagong leksyon ta nguwan na alduw,9,alduw,NOUN,NOUN,0.994624166,FALSE,NOUN
+87,2026-11-24T06:54:40.681815+00:00,Uda iya kapagalan sa paggibu.,0,Uda,VERB,VERB,0.999907524,FALSE,VERB
+87,2026-11-24T06:54:40.681815+00:00,Uda iya kapagalan sa paggibu.,1,iya,PRON,PRON,0.999208316,FALSE,PRON
+87,2026-11-24T06:54:40.681815+00:00,Uda iya kapagalan sa paggibu.,2,kapagalan,NOUN,NOUN,0.651558606,FALSE,NOUN
+87,2026-11-24T06:54:40.681815+00:00,Uda iya kapagalan sa paggibu.,3,sa,ADP,ADP,0.999999175,FALSE,ADP
+87,2026-11-24T06:54:40.681815+00:00,Uda iya kapagalan sa paggibu.,4,paggibu,NOUN,NOUN,0.999989107,FALSE,NOUN
+87,2026-11-24T06:54:40.681815+00:00,Uda iya kapagalan sa paggibu.,5,.,PUNCT,PUNCT,0.999992449,FALSE,PUNCT
+88,2026-11-24T06:56:08.179338+00:00,Uno kita miggalin na,0,Uno,PRON,PRON,0.966577271,FALSE,PRON
+88,2026-11-24T06:56:08.179338+00:00,Uno kita miggalin na,1,kita,PRON,PRON,0.997389782,FALSE,PRON
+88,2026-11-24T06:56:08.179338+00:00,Uno kita miggalin na,2,miggalin,VERB,VERB,0.999987945,FALSE,VERB
+88,2026-11-24T06:56:08.179338+00:00,Uno kita miggalin na,3,na,ADV,ADV,0.996490112,FALSE,ADV
+89,2026-11-24T06:57:31.810029+00:00,adi nman sadi tinampo,0,adi,PRON,PRON,0.99926389,FALSE,PRON
+89,2026-11-24T06:57:31.810029+00:00,adi nman sadi tinampo,1,nman,ADV,ADV,0.999717397,FALSE,ADV
+89,2026-11-24T06:57:31.810029+00:00,adi nman sadi tinampo,2,sadi,ADP,ADP,0.97449182,FALSE,ADP
+89,2026-11-24T06:57:31.810029+00:00,adi nman sadi tinampo,3,tinampo,NOUN,NOUN,0.981154831,FALSE,NOUN
+90,2026-11-24T07:04:10.866108+00:00,"Mayna, magloog na kita sadtu klasrum.",0,Mayna,INTJ,INTJ,0.482410869,FALSE,INTJ
+90,2026-11-24T07:04:10.866108+00:00,"Mayna, magloog na kita sadtu klasrum.",1,",",PUNCT,PUNCT,0.999994807,FALSE,PUNCT
+90,2026-11-24T07:04:10.866108+00:00,"Mayna, magloog na kita sadtu klasrum.",2,magloog,VERB,VERB,0.999397172,FALSE,VERB
+90,2026-11-24T07:04:10.866108+00:00,"Mayna, magloog na kita sadtu klasrum.",3,na,ADV,ADV,0.999971925,FALSE,ADV
+90,2026-11-24T07:04:10.866108+00:00,"Mayna, magloog na kita sadtu klasrum.",4,kita,PRON,PRON,0.99962961,FALSE,PRON
+90,2026-11-24T07:04:10.866108+00:00,"Mayna, magloog na kita sadtu klasrum.",5,sadtu,ADP,ADP,0.999196883,FALSE,ADP
+90,2026-11-24T07:04:10.866108+00:00,"Mayna, magloog na kita sadtu klasrum.",6,klasrum,NOUN,NOUN,0.999994283,TRUE,NOUN
+90,2026-11-24T07:04:10.866108+00:00,"Mayna, magloog na kita sadtu klasrum.",7,.,PUNCT,PUNCT,0.999994147,FALSE,PUNCT
+91,2026-11-24T07:05:57.428709+00:00,Nagbalik sira sadto baloy ni Lolo nira,0,Nagbalik,VERB,VERB,0.999993385,FALSE,VERB
+91,2026-11-24T07:05:57.428709+00:00,Nagbalik sira sadto baloy ni Lolo nira,1,sira,PRON,PRON,0.999562062,FALSE,PRON
+91,2026-11-24T07:05:57.428709+00:00,Nagbalik sira sadto baloy ni Lolo nira,2,sadto,ADP,ADP,0.99433647,FALSE,ADP
+91,2026-11-24T07:05:57.428709+00:00,Nagbalik sira sadto baloy ni Lolo nira,3,baloy,NOUN,NOUN,0.999922657,FALSE,NOUN
+91,2026-11-24T07:05:57.428709+00:00,Nagbalik sira sadto baloy ni Lolo nira,4,ni,ADP,ADP,0.988038891,FALSE,ADP
+91,2026-11-24T07:05:57.428709+00:00,Nagbalik sira sadto baloy ni Lolo nira,5,Lolo,NOUN,NOUN,0.948321856,FALSE,NOUN
+91,2026-11-24T07:05:57.428709+00:00,Nagbalik sira sadto baloy ni Lolo nira,6,nira,PRON,PRON,0.989079278,FALSE,PRON
+92,2026-11-24T07:06:54.760891+00:00,Unung klaseng igin su sadtu istorya,0,Unung,PRON,PRON,0.985374381,FALSE,PRON
+92,2026-11-24T07:06:54.760891+00:00,Unung klaseng igin su sadtu istorya,1,klaseng,NOUN,NOUN,0.991842243,FALSE,NOUN
+92,2026-11-24T07:06:54.760891+00:00,Unung klaseng igin su sadtu istorya,2,igin,NOUN,NOUN,0.964745468,FALSE,NOUN
+92,2026-11-24T07:06:54.760891+00:00,Unung klaseng igin su sadtu istorya,3,su,DET,DET,0.962331835,FALSE,DET
+92,2026-11-24T07:06:54.760891+00:00,Unung klaseng igin su sadtu istorya,4,sadtu,ADP,ADP,0.972421563,FALSE,ADP
+92,2026-11-24T07:06:54.760891+00:00,Unung klaseng igin su sadtu istorya,5,istorya,NOUN,NOUN,0.999932033,FALSE,NOUN
+93,2026-11-24T07:08:27.369263+00:00,"dawa naluog sadi,",0,dawa,SCONJ,SCONJ,0.999178723,FALSE,SCONJ
+93,2026-11-24T07:08:27.369263+00:00,"dawa naluog sadi,",1,naluog,VERB,VERB,0.922704842,TRUE,VERB
+93,2026-11-24T07:08:27.369263+00:00,"dawa naluog sadi,",2,sadi,ADV,ADV,0.968388885,FALSE,ADV
+93,2026-11-24T07:08:27.369263+00:00,"dawa naluog sadi,",3,",",PUNCT,PUNCT,0.999997739,FALSE,PUNCT
+94,2026-11-24T07:11:29.595752+00:00,sampulong mangga su nagiro ni Boboy sadto tanom nira.,0,sampulong,ADJ,NUM,0.599976138,FALSE,NUM
+94,2026-11-24T07:11:29.595752+00:00,sampulong mangga su nagiro ni Boboy sadto tanom nira.,1,mangga,NOUN,NOUN,0.832984146,FALSE,NOUN
+94,2026-11-24T07:11:29.595752+00:00,sampulong mangga su nagiro ni Boboy sadto tanom nira.,2,su,DET,DET,0.999880398,FALSE,DET
+94,2026-11-24T07:11:29.595752+00:00,sampulong mangga su nagiro ni Boboy sadto tanom nira.,3,nagiro,VERB,VERB,0.999212076,TRUE,VERB
+94,2026-11-24T07:11:29.595752+00:00,sampulong mangga su nagiro ni Boboy sadto tanom nira.,4,ni,ADP,ADP,0.998166792,FALSE,ADP
+94,2026-11-24T07:11:29.595752+00:00,sampulong mangga su nagiro ni Boboy sadto tanom nira.,5,Boboy,PROPN,PROPN,0.997435543,FALSE,PROPN
+94,2026-11-24T07:11:29.595752+00:00,sampulong mangga su nagiro ni Boboy sadto tanom nira.,6,sadto,ADP,ADP,0.999920301,FALSE,ADP
+94,2026-11-24T07:11:29.595752+00:00,sampulong mangga su nagiro ni Boboy sadto tanom nira.,7,tanom,NOUN,NOUN,0.999715333,FALSE,NOUN
+94,2026-11-24T07:11:29.595752+00:00,sampulong mangga su nagiro ni Boboy sadto tanom nira.,8,nira,PRON,PRON,0.999861415,FALSE,PRON
+94,2026-11-24T07:11:29.595752+00:00,sampulong mangga su nagiro ni Boboy sadto tanom nira.,9,.,PUNCT,PUNCT,0.999994423,FALSE,PUNCT
+95,2026-11-24T07:13:01.703933+00:00,Unung Alduw su pinakagagatikut na nagboluntaryong nagtanum,0,Unung,PRON,PRON,0.969091183,FALSE,PRON
+95,2026-11-24T07:13:01.703933+00:00,Unung Alduw su pinakagagatikut na nagboluntaryong nagtanum,1,Alduw,NOUN,NOUN,0.883374353,FALSE,NOUN
+95,2026-11-24T07:13:01.703933+00:00,Unung Alduw su pinakagagatikut na nagboluntaryong nagtanum,2,su,DET,DET,0.999993429,FALSE,DET
+95,2026-11-24T07:13:01.703933+00:00,Unung Alduw su pinakagagatikut na nagboluntaryong nagtanum,3,pinakagagatikut,ADJ,ADJ,0.999982533,TRUE,ADJ
+95,2026-11-24T07:13:01.703933+00:00,Unung Alduw su pinakagagatikut na nagboluntaryong nagtanum,4,na,PART,PART,0.974140597,FALSE,PART
+95,2026-11-24T07:13:01.703933+00:00,Unung Alduw su pinakagagatikut na nagboluntaryong nagtanum,5,nagboluntaryong,VERB,VERB,0.99993925,TRUE,VERB
+95,2026-11-24T07:13:01.703933+00:00,Unung Alduw su pinakagagatikut na nagboluntaryong nagtanum,6,nagtanum,VERB,VERB,0.999955323,TRUE,VERB
+96,2026-11-24T07:14:20.319526+00:00,Manungod sa uno su pinagbibisaranan nira James saka  Liza,0,Manungod,ADP,ADP,0.973263298,FALSE,ADP
+96,2026-11-24T07:14:20.319526+00:00,Manungod sa uno su pinagbibisaranan nira James saka  Liza,1,sa,ADP,ADP,0.999965154,FALSE,ADP
+96,2026-11-24T07:14:20.319526+00:00,Manungod sa uno su pinagbibisaranan nira James saka  Liza,2,uno,PRON,PRON,0.989566617,FALSE,PRON
+96,2026-11-24T07:14:20.319526+00:00,Manungod sa uno su pinagbibisaranan nira James saka  Liza,3,su,DET,DET,0.999960475,FALSE,DET
+96,2026-11-24T07:14:20.319526+00:00,Manungod sa uno su pinagbibisaranan nira James saka  Liza,4,pinagbibisaranan,VERB,VERB,0.741835378,TRUE,VERB
+96,2026-11-24T07:14:20.319526+00:00,Manungod sa uno su pinagbibisaranan nira James saka  Liza,5,nira,PRON,PRON,0.99690511,FALSE,ADP
+96,2026-11-24T07:14:20.319526+00:00,Manungod sa uno su pinagbibisaranan nira James saka  Liza,6,James,PROPN,PROPN,0.999215239,TRUE,PROPN
+96,2026-11-24T07:14:20.319526+00:00,Manungod sa uno su pinagbibisaranan nira James saka  Liza,7,saka,CCONJ,CCONJ,0.999958269,FALSE,CCONJ
+96,2026-11-24T07:14:20.319526+00:00,Manungod sa uno su pinagbibisaranan nira James saka  Liza,8,Liza,PROPN,PROPN,0.999449792,FALSE,PROPN
+97,2026-11-24T07:16:01.982355+00:00,Nagiyan sira Tatay saka Kuya sadtu uma,0,Nagiyan,VERB,VERB,0.999980268,FALSE,VERB
+97,2026-11-24T07:16:01.982355+00:00,Nagiyan sira Tatay saka Kuya sadtu uma,1,sira,PRON,DET,0.962851036,FALSE,DET
+97,2026-11-24T07:16:01.982355+00:00,Nagiyan sira Tatay saka Kuya sadtu uma,2,Tatay,NOUN,NOUN,0.758324639,FALSE,NOUN
+97,2026-11-24T07:16:01.982355+00:00,Nagiyan sira Tatay saka Kuya sadtu uma,3,saka,CCONJ,CCONJ,0.99992588,FALSE,CCONJ
+97,2026-11-24T07:16:01.982355+00:00,Nagiyan sira Tatay saka Kuya sadtu uma,4,Kuya,NOUN,NOUN,0.994865766,FALSE,NOUN
+97,2026-11-24T07:16:01.982355+00:00,Nagiyan sira Tatay saka Kuya sadtu uma,5,sadtu,ADP,ADP,0.999215318,FALSE,ADP
+97,2026-11-24T07:16:01.982355+00:00,Nagiyan sira Tatay saka Kuya sadtu uma,6,uma,NOUN,NOUN,0.999652495,FALSE,NOUN
+98,2026-11-24T07:21:54.617493+00:00,"habang nakaula iya sadto paanan ku bukid,",0,habang,SCONJ,SCONJ,0.998264304,FALSE,SCONJ
+98,2026-11-24T07:21:54.617493+00:00,"habang nakaula iya sadto paanan ku bukid,",1,nakaula,VERB,VERB,0.999981536,FALSE,VERB
+98,2026-11-24T07:21:54.617493+00:00,"habang nakaula iya sadto paanan ku bukid,",2,iya,PRON,PRON,0.999921957,FALSE,PRON
+98,2026-11-24T07:21:54.617493+00:00,"habang nakaula iya sadto paanan ku bukid,",3,sadto,ADP,ADP,0.999932399,FALSE,ADP
+98,2026-11-24T07:21:54.617493+00:00,"habang nakaula iya sadto paanan ku bukid,",4,paanan,NOUN,NOUN,0.99915542,TRUE,NOUN
+98,2026-11-24T07:21:54.617493+00:00,"habang nakaula iya sadto paanan ku bukid,",5,ku,ADP,ADP,0.963870041,FALSE,ADP
+98,2026-11-24T07:21:54.617493+00:00,"habang nakaula iya sadto paanan ku bukid,",6,bukid,NOUN,NOUN,0.999972379,FALSE,NOUN
+98,2026-11-24T07:21:54.617493+00:00,"habang nakaula iya sadto paanan ku bukid,",7,",",PUNCT,PUNCT,0.99999839,FALSE,PUNCT
+99,2026-11-24T07:24:03.742342+00:00,Nalabusan nira su puun ku mangga sa gilid ku tinampu na kadakul bunga,0,Nalabusan,VERB,VERB,0.990864351,FALSE,VERB
+99,2026-11-24T07:24:03.742342+00:00,Nalabusan nira su puun ku mangga sa gilid ku tinampu na kadakul bunga,1,nira,PRON,PRON,0.999922639,FALSE,PRON
+99,2026-11-24T07:24:03.742342+00:00,Nalabusan nira su puun ku mangga sa gilid ku tinampu na kadakul bunga,2,su,DET,DET,0.997256328,FALSE,DET
+99,2026-11-24T07:24:03.742342+00:00,Nalabusan nira su puun ku mangga sa gilid ku tinampu na kadakul bunga,3,puun,NOUN,NOUN,0.821536006,FALSE,NOUN
+99,2026-11-24T07:24:03.742342+00:00,Nalabusan nira su puun ku mangga sa gilid ku tinampu na kadakul bunga,4,ku,ADP,ADP,0.941867257,FALSE,ADP
+99,2026-11-24T07:24:03.742342+00:00,Nalabusan nira su puun ku mangga sa gilid ku tinampu na kadakul bunga,5,mangga,NOUN,NOUN,0.957308572,FALSE,NOUN
+99,2026-11-24T07:24:03.742342+00:00,Nalabusan nira su puun ku mangga sa gilid ku tinampu na kadakul bunga,6,sa,ADP,ADP,0.999998132,FALSE,ADP
+99,2026-11-24T07:24:03.742342+00:00,Nalabusan nira su puun ku mangga sa gilid ku tinampu na kadakul bunga,7,gilid,NOUN,NOUN,0.999929508,FALSE,NOUN
+99,2026-11-24T07:24:03.742342+00:00,Nalabusan nira su puun ku mangga sa gilid ku tinampu na kadakul bunga,8,ku,ADP,ADP,0.998517872,FALSE,ADP
+99,2026-11-24T07:24:03.742342+00:00,Nalabusan nira su puun ku mangga sa gilid ku tinampu na kadakul bunga,9,tinampu,NOUN,NOUN,0.984696724,TRUE,NOUN
+99,2026-11-24T07:24:03.742342+00:00,Nalabusan nira su puun ku mangga sa gilid ku tinampu na kadakul bunga,10,na,PART,PART,0.989131455,FALSE,PART
+99,2026-11-24T07:24:03.742342+00:00,Nalabusan nira su puun ku mangga sa gilid ku tinampu na kadakul bunga,11,kadakul,ADJ,ADJ,0.997137783,FALSE,ADJ
+99,2026-11-24T07:24:03.742342+00:00,Nalabusan nira su puun ku mangga sa gilid ku tinampu na kadakul bunga,12,bunga,NOUN,NOUN,0.997718836,FALSE,NOUN
+100,2026-11-24T07:26:15.580616+00:00,"Halos ngamin na tawu agku kamut, na ginagamit sa ngamin na bagay.",0,Halos,ADV,ADV,0.979699835,FALSE,ADV
+100,2026-11-24T07:26:15.580616+00:00,"Halos ngamin na tawu agku kamut, na ginagamit sa ngamin na bagay.",1,ngamin,PRON,PRON,0.99684361,FALSE,PRON
+100,2026-11-24T07:26:15.580616+00:00,"Halos ngamin na tawu agku kamut, na ginagamit sa ngamin na bagay.",2,na,PART,PART,0.999904194,FALSE,PART
+100,2026-11-24T07:26:15.580616+00:00,"Halos ngamin na tawu agku kamut, na ginagamit sa ngamin na bagay.",3,tawu,NOUN,NOUN,0.99369198,FALSE,NOUN
+100,2026-11-24T07:26:15.580616+00:00,"Halos ngamin na tawu agku kamut, na ginagamit sa ngamin na bagay.",4,agku,VERB,VERB,0.999107495,FALSE,VERB
+100,2026-11-24T07:26:15.580616+00:00,"Halos ngamin na tawu agku kamut, na ginagamit sa ngamin na bagay.",5,kamut,NOUN,NOUN,0.997220534,FALSE,NOUN
+100,2026-11-24T07:26:15.580616+00:00,"Halos ngamin na tawu agku kamut, na ginagamit sa ngamin na bagay.",6,",",PUNCT,PUNCT,0.999985823,FALSE,PUNCT
+100,2026-11-24T07:26:15.580616+00:00,"Halos ngamin na tawu agku kamut, na ginagamit sa ngamin na bagay.",7,na,PART,PART,0.99880322,FALSE,PART
+100,2026-11-24T07:26:15.580616+00:00,"Halos ngamin na tawu agku kamut, na ginagamit sa ngamin na bagay.",8,ginagamit,VERB,VERB,0.999511946,FALSE,VERB
+100,2026-11-24T07:26:15.580616+00:00,"Halos ngamin na tawu agku kamut, na ginagamit sa ngamin na bagay.",9,sa,ADP,ADP,0.999996366,FALSE,ADP
+100,2026-11-24T07:26:15.580616+00:00,"Halos ngamin na tawu agku kamut, na ginagamit sa ngamin na bagay.",10,ngamin,PRON,PRON,0.551368328,FALSE,PRON
+100,2026-11-24T07:26:15.580616+00:00,"Halos ngamin na tawu agku kamut, na ginagamit sa ngamin na bagay.",11,na,PART,PART,0.999986306,FALSE,PART
+100,2026-11-24T07:26:15.580616+00:00,"Halos ngamin na tawu agku kamut, na ginagamit sa ngamin na bagay.",12,bagay,NOUN,NOUN,0.993887812,FALSE,NOUN
+100,2026-11-24T07:26:15.580616+00:00,"Halos ngamin na tawu agku kamut, na ginagamit sa ngamin na bagay.",13,.,PUNCT,PUNCT,0.999996009,FALSE,PUNCT
+101,2026-11-24T07:31:24.046785+00:00,Sa leksyon na adi makatutuud ika na magistorya galin sadtu narungug o nasilngan mong istorya.,0,Sa,ADP,ADP,0.999996457,FALSE,ADP
+101,2026-11-24T07:31:24.046785+00:00,Sa leksyon na adi makatutuud ika na magistorya galin sadtu narungug o nasilngan mong istorya.,1,leksyon,NOUN,NOUN,0.99999979,FALSE,NOUN
+101,2026-11-24T07:31:24.046785+00:00,Sa leksyon na adi makatutuud ika na magistorya galin sadtu narungug o nasilngan mong istorya.,2,na,PART,PART,0.998160775,FALSE,PART
+101,2026-11-24T07:31:24.046785+00:00,Sa leksyon na adi makatutuud ika na magistorya galin sadtu narungug o nasilngan mong istorya.,3,adi,PRON,PRON,0.999017018,FALSE,PRON
+101,2026-11-24T07:31:24.046785+00:00,Sa leksyon na adi makatutuud ika na magistorya galin sadtu narungug o nasilngan mong istorya.,4,makatutuud,VERB,VERB,0.999997085,FALSE,VERB
+101,2026-11-24T07:31:24.046785+00:00,Sa leksyon na adi makatutuud ika na magistorya galin sadtu narungug o nasilngan mong istorya.,5,ika,PRON,PRON,0.999443379,FALSE,PRON
+101,2026-11-24T07:31:24.046785+00:00,Sa leksyon na adi makatutuud ika na magistorya galin sadtu narungug o nasilngan mong istorya.,6,na,PART,PART,0.960434599,FALSE,PART
+101,2026-11-24T07:31:24.046785+00:00,Sa leksyon na adi makatutuud ika na magistorya galin sadtu narungug o nasilngan mong istorya.,7,magistorya,VERB,VERB,0.998830849,FALSE,VERB
+101,2026-11-24T07:31:24.046785+00:00,Sa leksyon na adi makatutuud ika na magistorya galin sadtu narungug o nasilngan mong istorya.,8,galin,VERB,VERB,0.703405599,FALSE,ADP
+101,2026-11-24T07:31:24.046785+00:00,Sa leksyon na adi makatutuud ika na magistorya galin sadtu narungug o nasilngan mong istorya.,9,sadtu,ADP,ADP,0.947066128,FALSE,ADP
+101,2026-11-24T07:31:24.046785+00:00,Sa leksyon na adi makatutuud ika na magistorya galin sadtu narungug o nasilngan mong istorya.,10,narungug,NOUN,VERB,0.911088544,FALSE,VERB
+101,2026-11-24T07:31:24.046785+00:00,Sa leksyon na adi makatutuud ika na magistorya galin sadtu narungug o nasilngan mong istorya.,11,o,CCONJ,CCONJ,0.999643082,FALSE,CCONJ
+101,2026-11-24T07:31:24.046785+00:00,Sa leksyon na adi makatutuud ika na magistorya galin sadtu narungug o nasilngan mong istorya.,12,nasilngan,VERB,VERB,0.999286852,TRUE,VERB
+101,2026-11-24T07:31:24.046785+00:00,Sa leksyon na adi makatutuud ika na magistorya galin sadtu narungug o nasilngan mong istorya.,13,mong,PRON,PRON,0.994912122,FALSE,PRON
+101,2026-11-24T07:31:24.046785+00:00,Sa leksyon na adi makatutuud ika na magistorya galin sadtu narungug o nasilngan mong istorya.,14,istorya,NOUN,NOUN,0.999933209,FALSE,NOUN
+101,2026-11-24T07:31:24.046785+00:00,Sa leksyon na adi makatutuud ika na magistorya galin sadtu narungug o nasilngan mong istorya.,15,.,PUNCT,PUNCT,0.999989818,FALSE,PUNCT
+102,2026-11-24T07:33:53.108191+00:00,Diri ustu kanako adi na sapatos.,0,Diri,PART,PART,0.997881455,FALSE,PART
+102,2026-11-24T07:33:53.108191+00:00,Diri ustu kanako adi na sapatos.,1,ustu,VERB,ADJ,0.966137271,TRUE,ADJ
+102,2026-11-24T07:33:53.108191+00:00,Diri ustu kanako adi na sapatos.,2,kanako,PRON,PRON,0.999521502,FALSE,PRON
+102,2026-11-24T07:33:53.108191+00:00,Diri ustu kanako adi na sapatos.,3,adi,PRON,PRON,0.998823075,FALSE,PRON
+102,2026-11-24T07:33:53.108191+00:00,Diri ustu kanako adi na sapatos.,4,na,PART,PART,0.883402849,FALSE,PART
+102,2026-11-24T07:33:53.108191+00:00,Diri ustu kanako adi na sapatos.,5,sapatos,NOUN,NOUN,0.998847997,FALSE,NOUN
+102,2026-11-24T07:33:53.108191+00:00,Diri ustu kanako adi na sapatos.,6,.,PUNCT,PUNCT,0.999992611,FALSE,PUNCT
+103,2026-11-24T07:40:31.295498+00:00,Unung ayup su pinakadakul,0,Unung,PRON,PRON,0.977367439,FALSE,PRON
+103,2026-11-24T07:40:31.295498+00:00,Unung ayup su pinakadakul,1,ayup,NOUN,NOUN,0.999709896,FALSE,NOUN
+103,2026-11-24T07:40:31.295498+00:00,Unung ayup su pinakadakul,2,su,DET,DET,0.999957974,FALSE,DET
+103,2026-11-24T07:40:31.295498+00:00,Unung ayup su pinakadakul,3,pinakadakul,ADJ,ADJ,0.999118985,TRUE,ADJ
+104,2026-11-24T07:44:19.913258+00:00,"Dakul na paagi kin paunu adi magigibu, paryu ka paggibu ka twolevel outline ka binasang isturya o teksto.",0,Dakul,ADJ,ADJ,0.999992325,FALSE,ADJ
+104,2026-11-24T07:44:19.913258+00:00,"Dakul na paagi kin paunu adi magigibu, paryu ka paggibu ka twolevel outline ka binasang isturya o teksto.",1,na,PART,PART,0.999872289,FALSE,PART
+104,2026-11-24T07:44:19.913258+00:00,"Dakul na paagi kin paunu adi magigibu, paryu ka paggibu ka twolevel outline ka binasang isturya o teksto.",2,paagi,NOUN,NOUN,0.894813227,FALSE,NOUN
+104,2026-11-24T07:44:19.913258+00:00,"Dakul na paagi kin paunu adi magigibu, paryu ka paggibu ka twolevel outline ka binasang isturya o teksto.",3,kin,SCONJ,SCONJ,0.999119481,FALSE,SCONJ
+104,2026-11-24T07:44:19.913258+00:00,"Dakul na paagi kin paunu adi magigibu, paryu ka paggibu ka twolevel outline ka binasang isturya o teksto.",4,paunu,ADV,ADV,0.999945094,FALSE,ADV
+104,2026-11-24T07:44:19.913258+00:00,"Dakul na paagi kin paunu adi magigibu, paryu ka paggibu ka twolevel outline ka binasang isturya o teksto.",5,adi,PRON,PRON,0.999665302,FALSE,PRON
+104,2026-11-24T07:44:19.913258+00:00,"Dakul na paagi kin paunu adi magigibu, paryu ka paggibu ka twolevel outline ka binasang isturya o teksto.",6,magigibu,VERB,VERB,0.999951136,TRUE,VERB
+104,2026-11-24T07:44:19.913258+00:00,"Dakul na paagi kin paunu adi magigibu, paryu ka paggibu ka twolevel outline ka binasang isturya o teksto.",7,",",PUNCT,PUNCT,0.9999946,FALSE,PUNCT
+104,2026-11-24T07:44:19.913258+00:00,"Dakul na paagi kin paunu adi magigibu, paryu ka paggibu ka twolevel outline ka binasang isturya o teksto.",8,paryu,ADJ,ADJ,0.958766158,FALSE,ADJ
+104,2026-11-24T07:44:19.913258+00:00,"Dakul na paagi kin paunu adi magigibu, paryu ka paggibu ka twolevel outline ka binasang isturya o teksto.",9,ka,ADP,ADP,0.999207781,FALSE,ADP
+104,2026-11-24T07:44:19.913258+00:00,"Dakul na paagi kin paunu adi magigibu, paryu ka paggibu ka twolevel outline ka binasang isturya o teksto.",10,paggibu,NOUN,NOUN,0.999967658,FALSE,NOUN
+104,2026-11-24T07:44:19.913258+00:00,"Dakul na paagi kin paunu adi magigibu, paryu ka paggibu ka twolevel outline ka binasang isturya o teksto.",11,ka,ADP,ADP,0.999939665,FALSE,ADP
+104,2026-11-24T07:44:19.913258+00:00,"Dakul na paagi kin paunu adi magigibu, paryu ka paggibu ka twolevel outline ka binasang isturya o teksto.",12,twolevel,NOUN,NOUN,0.98266338,TRUE,ADJ
+104,2026-11-24T07:44:19.913258+00:00,"Dakul na paagi kin paunu adi magigibu, paryu ka paggibu ka twolevel outline ka binasang isturya o teksto.",13,outline,NOUN,NOUN,0.885956028,TRUE,NOUN
+104,2026-11-24T07:44:19.913258+00:00,"Dakul na paagi kin paunu adi magigibu, paryu ka paggibu ka twolevel outline ka binasang isturya o teksto.",14,ka,ADP,ADP,0.963200948,FALSE,ADP
+104,2026-11-24T07:44:19.913258+00:00,"Dakul na paagi kin paunu adi magigibu, paryu ka paggibu ka twolevel outline ka binasang isturya o teksto.",15,binasang,VERB,VERB,0.662048614,FALSE,VERB
+104,2026-11-24T07:44:19.913258+00:00,"Dakul na paagi kin paunu adi magigibu, paryu ka paggibu ka twolevel outline ka binasang isturya o teksto.",16,isturya,NOUN,NOUN,0.999294652,FALSE,NOUN
+104,2026-11-24T07:44:19.913258+00:00,"Dakul na paagi kin paunu adi magigibu, paryu ka paggibu ka twolevel outline ka binasang isturya o teksto.",17,o,CCONJ,CCONJ,0.999912701,FALSE,CCONJ
+104,2026-11-24T07:44:19.913258+00:00,"Dakul na paagi kin paunu adi magigibu, paryu ka paggibu ka twolevel outline ka binasang isturya o teksto.",18,teksto,NOUN,NOUN,0.997336938,FALSE,NOUN
+104,2026-11-24T07:44:19.913258+00:00,"Dakul na paagi kin paunu adi magigibu, paryu ka paggibu ka twolevel outline ka binasang isturya o teksto.",19,.,PUNCT,PUNCT,0.999991693,FALSE,PUNCT
+105,2026-11-24T07:45:31.334765+00:00,Unung alduw agku pinakagatikut na naipabakal .,0,Unung,PRON,PRON,0.955720878,FALSE,PRON
+105,2026-11-24T07:45:31.334765+00:00,Unung alduw agku pinakagatikut na naipabakal .,1,alduw,NOUN,NOUN,0.999635692,FALSE,NOUN
+105,2026-11-24T07:45:31.334765+00:00,Unung alduw agku pinakagatikut na naipabakal .,2,agku,VERB,VERB,0.995770483,FALSE,VERB
+105,2026-11-24T07:45:31.334765+00:00,Unung alduw agku pinakagatikut na naipabakal .,3,pinakagatikut,ADJ,ADJ,0.999821328,TRUE,ADJ
+105,2026-11-24T07:45:31.334765+00:00,Unung alduw agku pinakagatikut na naipabakal .,4,na,PART,PART,0.999836295,FALSE,PART
+105,2026-11-24T07:45:31.334765+00:00,Unung alduw agku pinakagatikut na naipabakal .,5,naipabakal,VERB,VERB,0.993094546,TRUE,VERB
+105,2026-11-24T07:45:31.334765+00:00,Unung alduw agku pinakagatikut na naipabakal .,6,.,PUNCT,PUNCT,0.999989432,FALSE,PUNCT

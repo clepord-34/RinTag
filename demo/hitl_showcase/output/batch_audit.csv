@@ -1,0 +1,9 @@
+sentence_id,timestamp,full_sentence,token_index,token,model_tag,user-corrected_tag,confidence,is_oov
+1,2026-11-30T09:57:02.830422+00:00,lyo baga totoo yan,0,lyo,INTJ,,0.3826,False
+1,2026-11-30T09:57:02.830422+00:00,lyo baga totoo yan,1,baga,ADV,,0.35,False
+1,2026-11-30T09:57:02.830422+00:00,lyo baga totoo yan,2,totoo,ADV,,0.3428,False
+1,2026-11-30T09:57:02.830422+00:00,lyo baga totoo yan,3,yan,PRON,,1.0,False
+2,2026-11-30T09:57:02.831429+00:00,ibani na 'ya bibi,0,ibani,ADJ,,0.7069,True
+2,2026-11-30T09:57:02.831429+00:00,ibani na 'ya bibi,1,na,ADV,,0.6559,False
+2,2026-11-30T09:57:02.831429+00:00,ibani na 'ya bibi,2,'ya,PRON,,0.5337,False
+2,2026-11-30T09:57:02.831429+00:00,ibani na 'ya bibi,3,bibi,INTJ,,0.3587,True

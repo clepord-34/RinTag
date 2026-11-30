@@ -1,0 +1,26 @@
+sentence_id,timestamp,full_sentence,token_index,token,model_tag,user-corrected_tag,confidence,is_oov
+1,2026-11-30T09:57:02.826420+00:00,Marhay na aga saindo gabos.,0,Marhay,ADJ,,0.8855,False
+1,2026-11-30T09:57:02.826420+00:00,Marhay na aga saindo gabos.,1,na,ADV,,0.8,False
+1,2026-11-30T09:57:02.826420+00:00,Marhay na aga saindo gabos.,2,aga,ADV,,0.7014,False
+1,2026-11-30T09:57:02.826420+00:00,Marhay na aga saindo gabos.,3,saindo,PRON,,0.9976,False
+1,2026-11-30T09:57:02.826420+00:00,Marhay na aga saindo gabos.,4,gabos,PRON,,0.9907,False
+1,2026-11-30T09:57:02.826420+00:00,Marhay na aga saindo gabos.,5,.,PUNCT,,1.0,False
+2,2026-11-30T09:57:02.826420+00:00,Su lalaki nagbasa libro.,0,Su,DET,,0.9999,False
+2,2026-11-30T09:57:02.826420+00:00,Su lalaki nagbasa libro.,1,lalaki,NOUN,,1.0,False
+2,2026-11-30T09:57:02.826420+00:00,Su lalaki nagbasa libro.,2,nagbasa,VERB,,0.9992,True
+2,2026-11-30T09:57:02.826420+00:00,Su lalaki nagbasa libro.,3,libro,NOUN,,0.9974,False
+2,2026-11-30T09:57:02.826420+00:00,Su lalaki nagbasa libro.,4,.,PUNCT,,1.0,False
+3,2026-11-30T09:57:02.826420+00:00,wagas na sasalan,0,wagas,NOUN,,0.5033,True
+3,2026-11-30T09:57:02.826420+00:00,wagas na sasalan,1,na,PART,,0.4596,False
+3,2026-11-30T09:57:02.826420+00:00,wagas na sasalan,2,sasalan,NOUN,,0.3766,True
+4,2026-11-30T09:57:02.827419+00:00,sare n upod ah ngkasulo,0,sare,NOUN,,0.4583,True
+4,2026-11-30T09:57:02.827419+00:00,sare n upod ah ngkasulo,1,n,PART,,0.4857,True
+4,2026-11-30T09:57:02.827419+00:00,sare n upod ah ngkasulo,2,upod,VERB,,0.4986,False
+4,2026-11-30T09:57:02.827419+00:00,sare n upod ah ngkasulo,3,ah,INTJ,,0.5298,False
+4,2026-11-30T09:57:02.827419+00:00,sare n upod ah ngkasulo,4,ngkasulo,VERB,,0.708,True
+5,2026-11-30T09:57:02.827419+00:00,pampa laki ing kayo nang bayarin,0,pampa,NOUN,,0.5031,True
+5,2026-11-30T09:57:02.827419+00:00,pampa laki ing kayo nang bayarin,1,laki,NOUN,,0.3122,True
+5,2026-11-30T09:57:02.827419+00:00,pampa laki ing kayo nang bayarin,2,ing,DET,,0.9787,False
+5,2026-11-30T09:57:02.827419+00:00,pampa laki ing kayo nang bayarin,3,kayo,ADJ,,0.5007,False
+5,2026-11-30T09:57:02.827419+00:00,pampa laki ing kayo nang bayarin,4,nang,PART,,0.4473,False
+5,2026-11-30T09:57:02.827419+00:00,pampa laki ing kayo nang bayarin,5,bayarin,NOUN,,0.3927,True

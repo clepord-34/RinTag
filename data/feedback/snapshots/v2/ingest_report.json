@@ -1,0 +1,144 @@
+{
+  "created_utc": "2026-11-30T09:25:38Z",
+  "label_policy": "validator",
+  "experimental": false,
+  "inputs": [
+    {
+      "path": "C:\\Users\\clepord\\Desktop\\RinTag Thesis\\RinTag\\prototype_feedback.csv",
+      "source": "prototype",
+      "sha256": "eff23a23385809671bb42b0578322f90e8d58b0424ae0681f2a34b812feb5b0d",
+      "n_rows": 643
+    }
+  ],
+  "near_dup_jaccard": 0.8,
+  "n_candidates": 101,
+  "n_ok": 98,
+  "n_rejected": 3,
+  "n_validated": 98,
+  "n_trainable": 98,
+  "n_train": 98,
+  "n_train_tokens": 630,
+  "rejected_by_reason": {
+    "tokenization_mismatch": 2,
+    "near_dup_test": 1
+  },
+  "n_tokens_with_validator_tag": 630,
+  "n_tokens_with_user_and_validator_tags": 630,
+  "validator_vs_model_agreement": 0.6666666666666666,
+  "validator_vs_model_expected_agreement": 0.107286470143613,
+  "validator_vs_model_kappa": 0.62660660762366,
+  "validator_vs_user_agreement": 0.9365079365079365,
+  "validator_vs_user_expected_agreement": 0.10681783824640967,
+  "validator_vs_user_kappa": 0.9289147654187259,
+  "agreement_by_source": {
+    "prototype": {
+      "n_tokens_with_validator_tag": 630,
+      "n_tokens_with_user_and_validator_tags": 630,
+      "validator_vs_user_agreement": 0.9365079365079365,
+      "validator_vs_user_expected_agreement": 0.10681783824640967,
+      "validator_vs_user_kappa": 0.9289147654187259
+    }
+  },
+  "top_model_to_validator_changes": [
+    {
+      "model_tag": "ADV",
+      "validator_tag": "PART",
+      "count": 21
+    },
+    {
+      "model_tag": "NOUN",
+      "validator_tag": "VERB",
+      "count": 15
+    },
+    {
+      "model_tag": "VERB",
+      "validator_tag": "NOUN",
+      "count": 13
+    },
+    {
+      "model_tag": "NOUN",
+      "validator_tag": "ADJ",
+      "count": 12
+    },
+    {
+      "model_tag": "ADV",
+      "validator_tag": "PRON",
+      "count": 8
+    },
+    {
+      "model_tag": "VERB",
+      "validator_tag": "ADJ",
+      "count": 8
+    },
+    {
+      "model_tag": "ADJ",
+      "validator_tag": "NOUN",
+      "count": 7
+    },
+    {
+      "model_tag": "ADV",
+      "validator_tag": "NOUN",
+      "count": 7
+    },
+    {
+      "model_tag": "ADJ",
+      "validator_tag": "VERB",
+      "count": 6
+    },
+    {
+      "model_tag": "DET",
+      "validator_tag": "ADP",
+      "count": 5
+    },
+    {
+      "model_tag": "PRON",
+      "validator_tag": "DET",
+      "count": 5
+    },
+    {
+      "model_tag": "VERB",
+      "validator_tag": "PART",
+      "count": 5
+    },
+    {
+      "model_tag": "ADJ",
+      "validator_tag": "ADV",
+      "count": 4
+    },
+    {
+      "model_tag": "ADV",
+      "validator_tag": "ADJ",
+      "count": 4
+    },
+    {
+      "model_tag": "NOUN",
+      "validator_tag": "PROPN",
+      "count": 4
+    },
+    {
+      "model_tag": "PRON",
+      "validator_tag": "PART",
+      "count": 4
+    },
+    {
+      "model_tag": "PRON",
+      "validator_tag": "VERB",
+      "count": 4
+    },
+    {
+      "model_tag": "VERB",
+      "validator_tag": "ADV",
+      "count": 4
+    },
+    {
+      "model_tag": "ADP",
+      "validator_tag": "ADJ",
+      "count": 3
+    },
+    {
+      "model_tag": "ADP",
+      "validator_tag": "ADV",
+      "count": 3
+    }
+  ]
+}
